@@ -345,6 +345,7 @@
   .gal__item.wide{grid-column:1/-1}
   .gal__ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg-soft)}
   .gal__item.wide .gal__ph{aspect-ratio:3/2}
+  .gal__item.wide .gal__ph.ratio43{aspect-ratio:4/3}
   .gal__ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
   .gal__item:hover .gal__ph img{transform:scale(1.03)}
   .gal__cap{display:block;padding:9px 12px 11px}
@@ -568,7 +569,7 @@
         <span class="gal__cap"><b>루프탑 — 밤</b><small>해가 지면 전구 조명이 켜집니다. 12/21은 17:17 일몰.</small></span>
       </button>
       <button class="gal__item wide" data-photo="3" aria-label="숯불 바베큐 사진 크게 보기">
-        <span class="gal__ph">
+        <span class="gal__ph ratio43">
           <img src="images/venue-bbq-grill.jpg" alt="숯 그릴 위에서 고기와 마늘, 버섯을 굽는 모습" loading="lazy" width="1200" height="900">
           <span class="gal__tag">바베큐</span>
           <span class="gal__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
