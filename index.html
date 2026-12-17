@@ -11,13 +11,13 @@
 <meta name="apple-mobile-web-app-title" content="과메기 파티">
 <meta property="og:type" content="website">
 <meta property="og:title" content="과메기 파티 · 12.21(월) 18:00">
-<meta property="og:description" content="글램공간 논현점 루프탑 바베큐 — 오시는 길, 챙길 것, 장보기, 주차까지 한 번에.">
+<meta property="og:description" content="글램공간 논현점 실내 + 루프탑 숯불 바베큐 — 공간 사진, 오시는 길, 챙길 것, 장보기, 주차까지 한 번에.">
 <meta property="og:url" content="https://junemoe-jeong.github.io/gwamegi-party-2026/">
 <meta property="og:site_name" content="과메기 파티">
 <meta property="og:image" content="https://junemoe-jeong.github.io/gwamegi-party-2026/images/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="과메기 파티 · 12월 21일 월요일 18:00–24:00 · 글램공간 논현점 루프탑 바베큐">
+<meta property="og:image:alt" content="과메기 파티 · 12월 21일 월요일 18:00–24:00 · 글램공간 논현점 실내 + 루프탑 바베큐">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://junemoe-jeong.github.io/gwamegi-party-2026/images/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%231a0d09'/%3E%3Ccircle cx='32' cy='34' r='13' fill='none' stroke='%23fb923c' stroke-width='3.2'/%3E%3Cpath d='M32 12v9M20 17l5 7M44 17l-5 7' stroke='%23fcd9a8' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
@@ -333,6 +333,57 @@
   .note a{color:var(--accent);font-weight:680;text-decoration:none}
   .note a:hover{text-decoration:underline}
 
+  /* ── gallery ── */
+  .gal{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media(max-width:560px){.gal{grid-template-columns:1fr}}
+  .gal__item{
+    position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);
+    background:var(--card);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-sm);
+    text-align:left;transition:transform .18s ease;-webkit-tap-highlight-color:transparent;
+  }
+  .gal__item:active{transform:scale(.995)}
+  .gal__item.wide{grid-column:1/-1}
+  .gal__ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg-soft)}
+  .gal__item.wide .gal__ph{aspect-ratio:3/2}
+  .gal__ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+  .gal__item:hover .gal__ph img{transform:scale(1.03)}
+  .gal__cap{display:block;padding:9px 12px 11px}
+  .gal__cap b{display:block;font-size:12.9px;font-weight:730;letter-spacing:-.015em}
+  .gal__cap small{display:block;margin-top:2px;color:var(--muted);font-size:11.5px;line-height:1.45}
+  .gal__tag{
+    position:absolute;left:9px;top:9px;padding:3px 8px;border-radius:999px;font-size:10.3px;font-weight:770;
+    background:rgba(16,12,10,.6);color:#fff8f0;letter-spacing:.01em;
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  }
+  .gal__zoom{
+    position:absolute;right:9px;bottom:9px;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(16,12,10,.52);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  }
+  .gal__zoom svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+
+  /* ── lightbox ── */
+  .lb{
+    position:fixed;inset:0;z-index:95;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    background:rgba(8,5,4,.95);padding:calc(14px + env(safe-area-inset-top)) 12px calc(16px + env(safe-area-inset-bottom));
+  }
+  .lb[hidden]{display:none}
+  .lb__img{max-width:min(100%,980px);max-height:74vh;border-radius:12px;box-shadow:0 30px 70px -30px #000;object-fit:contain}
+  .lb__bar{display:flex;align-items:center;gap:14px;width:100%;max-width:min(100%,980px);margin-top:14px;color:#f4e8dd}
+  .lb__tx{flex:1;min-width:0;line-height:1.5}
+  .lb__tx b{display:block;font-size:14px;font-weight:740;color:#fff;letter-spacing:-.015em}
+  .lb__tx small{font-size:12px;color:rgba(244,232,221,.66)}
+  .lb__nav{display:flex;gap:8px;flex:0 0 auto}
+  .lb__btn{
+    width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.22);
+    background:rgba(255,255,255,.1);color:#fff;display:grid;place-items:center;
+  }
+  .lb__btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .lb__x{
+    position:absolute;top:calc(10px + env(safe-area-inset-top));right:14px;width:38px;height:38px;border-radius:50%;
+    border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.1);color:#fff;font-size:14px;line-height:1;
+  }
+  body.lb-open{overflow:hidden}
+
   /* ── tab bar ── */
   .tabbar{
     position:fixed;z-index:40;left:50%;transform:translateX(-50%);
@@ -421,12 +472,12 @@
     </div>
 
     <h1>12월 21일,<br><em>과메기</em> 파티</h1>
-    <p class="hero__sub">논현동 5층 루프탑에서 여섯이 모입니다 — 밤 6시부터 자정까지.</p>
+    <p class="hero__sub">논현동 5층 실내와 위층 루프탑에서 여섯이 모입니다 — 과메기 굽고, 숯불에 고기도 굽습니다. 밤 6시부터 자정까지.</p>
 
     <div class="hero__meta">
       <span class="pill pill--accent">12/21 (월) 18:00 – 24:00</span>
-      <span class="pill">글램공간 논현점 · 루프탑 바베큐</span>
-      <span class="pill">6명</span>
+      <span class="pill">글램공간 논현점 · 실내 + 루프탑</span>
+      <span class="pill">6명 · 바베큐 신청 완료</span>
     </div>
 
     <div class="countdown">
@@ -443,7 +494,7 @@
     <article class="card meaning">
       <div class="meaning__kicker">2026 winter · gwamegi night</div>
       <h2>꽁치가 맛있는 계절,<br>불판 올리고 한잔합니다</h2>
-      <p class="lead">겨울 과메기와 따뜻한 술 한잔을 위해 논현동 루프탑을 빌렸습니다. 오시는 길부터 챙길 것, 장보기, 주차까지 이 페이지 하나에 정리해 두었어요. 아래 탭에서 필요한 것만 보셔도 됩니다.</p>
+      <p class="lead">겨울 과메기와 따뜻한 술 한잔을 위해 논현동 파티룸을 통째로 빌렸습니다. 5층 실내에서 과메기를 굽고, 위층 루프탑에서는 숯불에 고기도 굽습니다. 공간 사진부터 오시는 길, 챙길 것, 장보기, 주차까지 이 페이지 하나에 정리해 두었어요.</p>
       <div class="meaning__chips">
         <span class="chip"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>12월 21일 월요일</span>
         <span class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>18:00 – 24:00</span>
@@ -467,7 +518,8 @@
           장소
         </div>
         <strong>글램공간 논현점</strong>
-        <p>루프탑 바베큐 강남파티룸 · 세영빌딩 5층</p>
+        <p>세영빌딩 5층 실내 + 위층 루프탑 · 단독 대관</p>
+        <button class="link" data-goto="home" data-scroll="gal">공간 사진 보기 →</button>
         <button class="link" data-goto="way">오시는 길 보기 →</button>
       </article>
       <article class="card info">
@@ -489,6 +541,93 @@
       </article>
     </div>
 
+    <div class="sec-h" id="gal"><h2>공간 미리보기</h2><span>실제 사진 · 눌러서 크게</span></div>
+    <div class="gal">
+      <button class="gal__item wide" data-photo="0" aria-label="루프탑 사진 크게 보기">
+        <span class="gal__ph">
+          <img src="images/venue-rooftop-dusk.jpg" alt="글램공간 논현점 루프탑 — 해 질 무렵 긴 테이블과 숯 그릴, 난로" loading="lazy" width="900" height="600">
+          <span class="gal__tag">루프탑</span>
+          <span class="gal__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+        </span>
+        <span class="gal__cap"><b>루프탑 — 해 질 무렵</b><small>긴 테이블과 숯 그릴, 난로까지 세팅된 모습. 고기는 여기서 굽습니다.</small></span>
+      </button>
+      <button class="gal__item" data-photo="1" aria-label="루프탑 낮 사진 크게 보기">
+        <span class="gal__ph">
+          <img src="images/venue-rooftop-day.jpg" alt="글램공간 논현점 루프탑 — 산토리니 벽화와 화이트 테이블, 숯 그릴" loading="lazy" width="900" height="509">
+          <span class="gal__tag">루프탑</span>
+          <span class="gal__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+        </span>
+        <span class="gal__cap"><b>루프탑 — 낮</b><small>산토리니 벽화 앞 테이블. 오른쪽 검은 원형이 숯 그릴입니다.</small></span>
+      </button>
+      <button class="gal__item" data-photo="2" aria-label="루프탑 밤 사진 크게 보기">
+        <span class="gal__ph">
+          <img src="images/venue-rooftop-night.jpg" alt="글램공간 논현점 루프탑 — 밤에 전구 조명을 켜고 테이블을 차린 모습" loading="lazy" width="900" height="600">
+          <span class="gal__tag">루프탑</span>
+          <span class="gal__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+        </span>
+        <span class="gal__cap"><b>루프탑 — 밤</b><small>해가 지면 전구 조명이 켜집니다. 12/21은 17:17 일몰.</small></span>
+      </button>
+      <button class="gal__item wide" data-photo="3" aria-label="숯불 바베큐 사진 크게 보기">
+        <span class="gal__ph">
+          <img src="images/venue-bbq-grill.jpg" alt="숯 그릴 위에서 고기와 마늘, 버섯을 굽는 모습" loading="lazy" width="1200" height="900">
+          <span class="gal__tag">바베큐</span>
+          <span class="gal__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+        </span>
+        <span class="gal__cap"><b>숯 그릴 위에서</b><small>고기·통마늘·버섯. 그릴과 숯·집게·가위는 파티룸이 세팅해 줍니다.</small></span>
+      </button>
+      <button class="gal__item" data-photo="4" aria-label="실내 홀 사진 크게 보기">
+        <span class="gal__ph">
+          <img src="images/venue-inside-hall.jpg" alt="5층 실내 홀 — 긴 원목 테이블과 의자, 120인치 빔스크린" loading="lazy" width="1200" height="900">
+          <span class="gal__tag">5층 실내</span>
+          <span class="gal__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+        </span>
+        <span class="gal__cap"><b>5층 실내 홀</b><small>긴 원목 테이블 네 줄과 120인치 스크린. 과메기는 여기서 굽습니다.</small></span>
+      </button>
+      <button class="gal__item" data-photo="5" aria-label="실내 테이블·소파 사진 크게 보기">
+        <span class="gal__ph">
+          <img src="images/venue-inside-tables.jpg" alt="실내 테이블과 소파베드, 보드게임 선반" loading="lazy" width="1024" height="768">
+          <span class="gal__tag">5층 실내</span>
+          <span class="gal__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+        </span>
+        <span class="gal__cap"><b>실내 테이블·소파 존</b><small>테이블마다 앉아서 먹고, 뒤편 소파베드에서 쉬어도 됩니다.</small></span>
+      </button>
+      <button class="gal__item" data-photo="6" aria-label="소파 라운지 사진 크게 보기">
+        <span class="gal__ph">
+          <img src="images/venue-inside-lounge.jpg" alt="실내 소파 라운지 — 화이트 소파와 야자수 화분" loading="lazy" width="900" height="900">
+          <span class="gal__tag">5층 실내</span>
+          <span class="gal__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+        </span>
+        <span class="gal__cap"><b>소파 라운지</b><small>사진 남기기 좋은 자리. 담요와 쿠션도 있습니다.</small></span>
+      </button>
+      <button class="gal__item" data-photo="7" aria-label="보드게임 사진 크게 보기">
+        <span class="gal__ph">
+          <img src="images/venue-boardgames.jpg" alt="보드게임 선반 — 스플렌더, 루미큐브, 셜록13 등" loading="lazy" width="1200" height="900">
+          <span class="gal__tag">비치</span>
+          <span class="gal__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+        </span>
+        <span class="gal__cap"><b>보드게임 30여 종</b><small>스플렌더·루미큐브·셜록13·할리갈리 등. 노래방도 있습니다.</small></span>
+      </button>
+    </div>
+    <p class="note">파티룸이 공개한 실제 공간 사진입니다. <b>5층은 실내 홀, 루프탑은 그 위층</b>이고 둘 다 우리끼리 씁니다. <b>엘리베이터가 없어 계단으로 올라와야 해요</b> — 캐리어·무거운 짐은 미리 나눠 드세요.</p>
+
+    <div class="sec-h"><h2>공간 구성</h2><span>파티룸 안내 기준</span></div>
+    <article class="card place">
+      <dl class="facts">
+        <dt>5층 실내</dt><dd>8인 테이블 4개 · 의자 50개 · 120인치 빔스크린 · 화이트보드 · 노래방 · 보드게임 30여 종 · 소파베드와 담요</dd>
+        <dt>루프탑</dt><dd>8인 테이블 3개 · 숯 그릴 3대 · 대형 파라솔 · 난로·히터 · 흡연부스</dd>
+        <dt>주방</dt><dd>냉장고 2대 · 냉온정수기 · 전자레인지 · 전기포트 · 종이컵 · 와인잔 10개 · 쟁반·채반 <b>(싱크대·인덕션은 없음)</b></dd>
+        <dt>주의</dt><dd>엘리베이터 없음(계단) · 실내 금연 · CCTV 24시간 녹화</dd>
+      </dl>
+    </article>
+
+    <div class="callout" style="margin-top:14px">
+      <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M7 20h10M8 16h8"/><path d="M12 4c2 2 2 4 0 6s-2 4 0 6"/><path d="M5 16c0-2 1.5-3 1.5-3M19 16c0-2-1.5-3-1.5-3"/></svg></span>
+      <div>
+        <b>루프탑에서 고기도 굽습니다</b>
+        <p>숯·대형 그릴·토치·방염장갑·집게·가위·아이스박스·테라스 테이블은 파티룸에서 세팅해 줍니다. 우리는 <b>고기와 쌈채소·양념</b>만 사 오면 돼요. 6명이면 6~8인용 그릴 1세트로 충분합니다.</p>
+      </div>
+    </div>
+
     <div class="sec-h"><h2>당일 흐름</h2><span>18:00 start</span></div>
     <article class="card day">
       <ul class="tl">
@@ -498,14 +637,18 @@
         </li>
         <li>
           <time>18:00</time>
-          <div class="ev ev--star"><b>파티 시작</b><small>5층 루프탑에서 불판 올리고 과메기 굽습니다. 마트에서 미리 장 봐 두면 좋아요.</small></div>
+          <div class="ev ev--star"><b>파티 시작 · 5층 실내</b><small>실내 홀에서 불판 올리고 과메기부터. 마트에서 미리 장 봐 두면 좋아요.</small></div>
+        </li>
+        <li>
+          <time>19:30</time>
+          <div class="ev ev--star"><b>루프탑으로 올라가 숯불 바베큐</b><small>그릴에 숯 피우고 고기·마늘·버섯 굽습니다. 위층이라 <b>겉옷 챙겨 올라오세요.</b></small></div>
         </li>
         <li>
           <time>24:00</time>
           <div class="ev"><b>종료</b><small>밤타임은 자정까지입니다. 막차·택시 시간은 각자 미리 확인해 두세요.</small></div>
         </li>
       </ul>
-      <p class="tl__note">그 사이 순서는 그날 분위기대로. 불판은 하나씩 번갈아 쓰면 됩니다.</p>
+      <p class="tl__note">그 사이 순서는 그날 분위기대로. 불판과 그릴은 하나씩 번갈아 쓰면 됩니다.</p>
     </article>
 
     <div class="sec-h"><h2>오늘의 날씨</h2><span>루프탑이라 밤엔 춥습니다</span></div>
@@ -516,14 +659,15 @@
       <div class="wx__row">
         <div class="wx__t"><b>2°</b><span>18시</span></div>
         <div class="wx__t"><b>1°</b><span>21시</span></div>
-        <div class="wx__d">구름 조금 · 저녁 강수 확률 <b>0%</b><br>겨울 루프탑이니 <b>따뜻한 겉옷</b> 챙겨 오세요.</div>
+        <div class="wx__t"><b>1°</b><span>24시</span></div>
+        <div class="wx__d">구름 조금 · 저녁 강수 확률 <b>0%</b> · 바람 약함<br>루프탑에 난로·히터가 있지만 오래 구우면 추워요. <b>따뜻한 겉옷·핫팩</b> 챙겨 오시고, 실내로 들어왔다 나가도 됩니다.</div>
       </div>
       <p class="wx__src">2026-12-17 오후 확인, 애플 날씨 예보 · <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.2c-1-1.4-2.6-2-4-1.6C5.6 6.2 4.4 8.8 4.9 11.8c.5 3 2.6 6.4 4.6 6.4.9 0 1.4-.5 2.5-.5s1.6.5 2.5.5c2 0 4.1-3.4 4.6-6.4.5-3-.7-5.6-3.1-6.2-1.4-.4-3 .2-4 1.6z"/><path d="M12.5 6.3c.2-1.5 1.3-2.6 2.8-2.9.1 1.6-1 2.8-2.8 2.9z"/></svg>Weather</a></p>
     </article>
 
-    <div class="sec-h"><h2>챙길 것</h2><span>5가지 + 먹거리</span></div>
+    <div class="sec-h"><h2>챙길 것</h2><span>기본 5 + 먹거리 + 바베큐</span></div>
     <article class="card place">
-      <p>현장에 버너와 집게·가위·과도·종이컵은 있습니다. <b>부탄가스, 일회용냄비, 접시, 수저, 물티슈</b>는 따로 챙겨 주세요. 과메기와 안주·술도 각자 조금씩.</p>
+      <p>현장에 버너·집게·가위·과도·종이컵·숯그릴은 있습니다. <b>부탄가스, 일회용냄비, 접시, 수저, 물티슈</b>는 따로 챙겨 주세요. 과메기·안주·술에 <b>고기와 쌈채소·양념</b>까지 각자 조금씩 나눠 사 오면 됩니다.</p>
       <div class="place__links">
         <button class="btn btn--primary" data-goto="check">준비물 체크리스트 열기</button>
         <button class="btn" data-goto="shop">장보기 보기</button>
@@ -557,8 +701,12 @@
         </div>
         <span class="badge b-walk">논현역 도보 6분</span>
       </div>
-      <p>세영빌딩(구. 영창빌딩) <b>5층</b> · 1층 검은색 간판 <b>‘박경자식당’</b> 왼쪽 주차장 안쪽 출입구로 들어옵니다.</p>
+      <p>세영빌딩(구. 영창빌딩) <b>5층</b> · 1층 검은색 간판 <b>‘박경자식당’</b> 왼쪽 주차장 안쪽 출입구로 들어옵니다. <b>5층은 실내 홀, 루프탑은 그 위층</b>입니다.</p>
       <div class="place__links">
+        <button class="btn" data-goto="home" data-scroll="gal">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="1.6"/><path d="M3 16l5-4 4 3 3-2 6 5"/></svg>
+          공간 사진 보기
+        </button>
         <button class="btn btn--primary" id="copyAddrTop">
           <svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
           주소 복사
@@ -592,9 +740,9 @@
         <li><div><b>논현역 7번 출구로 올라옵니다</b><small>7호선 · 신분당선 논현역</small></div></li>
         <li><div><b>강남대로를 따라 논현역 교차로를 건너 신반포로 방향으로 걷습니다</b><small>출구에서 파티룸까지 약 300m, 도보 6분</small></div></li>
         <li><div><b>구두 수선 부스가 보이면 오른쪽을 보세요</b><small>유리 온실 같은 커피숍 위로 파티룸이 보입니다. 옆의 보라색 외벽 건물(집메달 부동산)을 끼고 첫 번째 골목으로 들어갑니다.</small></div></li>
-        <li><div><b>검은색 간판 ‘박경자식당’ 왼쪽 주차장 안쪽 출입구</b><small>들어가서 5층으로 올라오시면 됩니다.</small></div></li>
+        <li><div><b>검은색 간판 ‘박경자식당’ 왼쪽 주차장 안쪽 출입구</b><small>들어가서 5층으로 올라오시면 됩니다. 엘리베이터는 없고 계단이에요 — 짐이 많으면 쉬어 가며 올라오세요.</small></div></li>
       </ol>
-      <p class="tl__note">지도 앱에는 건물 이름이 <b>‘영창빌딩’</b>으로 나올 수 있어요. 지금 이름은 <b>세영빌딩</b>입니다. 보라색 부동산 바로 옆 건물이에요.</p>
+      <p class="tl__note">지도 앱에는 건물 이름이 <b>‘영창빌딩’</b>으로 나올 수 있어요. 지금 이름은 <b>세영빌딩</b>입니다. 보라색 부동산 바로 옆 건물이에요. 5층에서 과메기, 위층 루프탑에서 고기 — 올라갔다 내려왔다 하기 편하게 신발은 편한 걸로.</p>
     </article>
 
     <div class="callout">
@@ -625,7 +773,7 @@
     </p>
 
     <article class="card progress">
-      <div class="progress__row"><b>챙길 것</b><span id="progText">0 / 8</span></div>
+      <div class="progress__row"><b>챙길 것</b><span id="progText">0 / 13</span></div>
       <div class="bar"><i id="progBar"></i></div>
     </article>
 
@@ -634,6 +782,9 @@
 
     <div class="grouphead"><h3>먹거리 · 술</h3><span id="count-food">0 / 3</span></div>
     <ul class="check" id="check-food"></ul>
+
+    <div class="grouphead"><h3>루프탑 바베큐</h3><span id="count-bbq">0 / 5</span></div>
+    <ul class="check" id="check-bbq"></ul>
 
     <button class="reset" id="resetBtn">체크 모두 지우기</button>
 
@@ -648,13 +799,23 @@
       <span class="sup">전자레인지</span>
       <span class="sup">냉장고</span>
       <span class="sup">냉·온 정수기</span>
+      <span class="sup">대형 숯그릴</span>
+      <span class="sup">참숯·착화제</span>
+      <span class="sup">토치</span>
+      <span class="sup">석쇠·불판</span>
+      <span class="sup">방염장갑</span>
+      <span class="sup">아이스박스</span>
+      <span class="sup">와인잔 10개</span>
+      <span class="sup">쟁반·채반</span>
+      <span class="sup">루프탑 난로·히터</span>
+      <span class="sup">파라솔</span>
     </article>
 
     <div class="callout" style="margin-top:14px">
       <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M3 6h18l-2 13H5L3 6z"/><path d="M8 6V4h8v2"/></svg></span>
       <div>
         <b>무겁게 들고 오지 마세요</b>
-        <p>도보 1분 즐거운마트에서 <b>2만 원 이상</b> 사면 파티룸 문 앞까지 배송해 줍니다. 일회용품·술·식재료를 한 번에 사기 좋아요.</p>
+        <p>도보 1분 즐거운마트에서 <b>2만 원 이상</b> 사면 파티룸 문 앞까지 배송해 줍니다. 고기·술·일회용품·식재료를 한 번에 사기 좋아요.</p>
       </div>
     </div>
   </section>
@@ -792,7 +953,7 @@
   </section>
 
   <footer>
-    <p><b>2026 과메기 파티</b> · 12.21 MON · 글램공간 논현점 루프탑 바베큐</p>
+    <p><b>2026 과메기 파티</b> · 12.21 MON · 글램공간 논현점 실내 + 루프탑 바베큐</p>
     <p>문의 <a href="tel:050713940646">0507-1394-0646</a> · 이 페이지는 링크를 받은 분께만 공유해 주세요.</p>
     <p style="margin-top:10px"><button class="btn" id="footerShare" style="font-size:12px">
       <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
@@ -851,6 +1012,18 @@
       </button>
     </div>
     <div class="urlbox"><b>PAGE</b><span id="pageUrl"></span></div>
+  </div>
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="공간 사진 크게 보기">
+  <button class="lb__x" id="lbX" aria-label="닫기">✕</button>
+  <img class="lb__img" id="lbImg" alt="">
+  <div class="lb__bar">
+    <div class="lb__tx"><b id="lbTitle"></b><small id="lbCap"></small></div>
+    <div class="lb__nav">
+      <button class="lb__btn" id="lbPrev" aria-label="이전 사진"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="lb__btn" id="lbNext" aria-label="다음 사진"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
   </div>
 </div>
 
@@ -949,7 +1122,7 @@
     nativeBtn.addEventListener("click", function(){
       navigator.share({
         title: "과메기 파티 · 12.21(월) 18:00",
-        text: "12월 21일 월요일 밤 6시, 글램공간 논현점 루프탑에서 과메기 파티! 오시는 길과 준비물은 여기 있어요.",
+        text: "12월 21일 월요일 밤 6시, 글램공간 논현점에서 과메기 파티! 실내에서 과메기, 루프탑에서 숯불 바베큐까지. 오시는 길과 준비물은 여기 있어요.",
         url: pageUrl()
       }).catch(function(){});
     });
@@ -974,7 +1147,7 @@
       numEl.textContent = "NOW";
       numEl.style.fontSize = "20px";
       titleEl.textContent = "지금 파티 중";
-      subEl.textContent = "5층 루프탑 · 24:00까지";
+      subEl.textContent = "5층 실내 + 루프탑 · 24:00까지";
       return;
     }
     var day = 86400000;
@@ -990,7 +1163,7 @@
     } else {
       numEl.textContent = h + ":" + (m < 10 ? "0" + m : m);
       titleEl.textContent = "오늘 저녁 6시에 만나요";
-      subEl.textContent = "5층 루프탑 · 17:30부터 짐 보관 가능";
+      subEl.textContent = "5층 실내 + 루프탑 · 17:30부터 짐 보관 가능";
     }
   }
   tick();
@@ -1018,7 +1191,71 @@
     if (!go) return;
     e.preventDefault();
     showTab(go.getAttribute("data-goto"), true);
+    var sc = go.getAttribute("data-scroll");
+    if (sc){
+      requestAnimationFrame(function(){
+        var t = document.getElementById(sc);
+        if (t) t.scrollIntoView({ behavior:"smooth", block:"start" });
+      });
+    }
   });
+
+  /* ── photo gallery ── */
+  var PHOTOS = [
+    { src:"images/venue-rooftop-dusk.jpg", t:"루프탑 — 해 질 무렵", d:"긴 테이블과 숯 그릴, 난로까지 세팅된 모습. 고기는 이 자리에서 굽습니다." },
+    { src:"images/venue-rooftop-day.jpg", t:"루프탑 — 낮", d:"산토리니 벽화 앞 테이블. 오른쪽 검은 원형이 숯 그릴입니다." },
+    { src:"images/venue-rooftop-night.jpg", t:"루프탑 — 밤", d:"해가 지면 전구 조명이 켜집니다. 12/21 일몰은 17:17." },
+    { src:"images/venue-bbq-grill.jpg", t:"숯 그릴 위에서", d:"고기·통마늘·버섯. 그릴과 숯·집게·가위는 파티룸이 세팅해 줍니다." },
+    { src:"images/venue-inside-hall.jpg", t:"5층 실내 홀", d:"긴 원목 테이블 네 줄과 120인치 스크린. 과메기는 여기서 굽습니다." },
+    { src:"images/venue-inside-tables.jpg", t:"실내 테이블·소파 존", d:"테이블마다 앉아서 먹고, 뒤편 소파베드에서 쉬어도 됩니다." },
+    { src:"images/venue-inside-lounge.jpg", t:"소파 라운지", d:"사진 남기기 좋은 자리. 담요와 쿠션도 있습니다." },
+    { src:"images/venue-boardgames.jpg", t:"보드게임 30여 종", d:"스플렌더·루미큐브·셜록13·할리갈리 등. 노래방도 있습니다." }
+  ];
+  var lb = document.getElementById("lb");
+  var lbImg = document.getElementById("lbImg");
+  var lbTitle = document.getElementById("lbTitle");
+  var lbCap = document.getElementById("lbCap");
+  var lbIdx = 0;
+  function paintLb(){
+    var p = PHOTOS[lbIdx];
+    if (!p) return;
+    lbImg.src = p.src;
+    lbImg.alt = p.t;
+    lbTitle.textContent = p.t;
+    lbCap.textContent = p.d;
+  }
+  function openLb(i){
+    lbIdx = (i + PHOTOS.length) % PHOTOS.length;
+    paintLb();
+    lb.hidden = false;
+    document.body.classList.add("lb-open");
+  }
+  function closeLb(){
+    lb.hidden = true;
+    document.body.classList.remove("lb-open");
+  }
+  function stepLb(n){ lbIdx = (lbIdx + n + PHOTOS.length) % PHOTOS.length; paintLb(); }
+  document.querySelectorAll("[data-photo]").forEach(function(el){
+    el.addEventListener("click", function(){ openLb(parseInt(el.getAttribute("data-photo"),10) || 0); });
+  });
+  document.getElementById("lbX").addEventListener("click", closeLb);
+  document.getElementById("lbPrev").addEventListener("click", function(){ stepLb(-1); });
+  document.getElementById("lbNext").addEventListener("click", function(){ stepLb(1); });
+  lb.addEventListener("click", function(e){ if (e.target === lb || e.target === lbImg) closeLb(); });
+  document.addEventListener("keydown", function(e){
+    if (lb.hidden) return;
+    if (e.key === "Escape") closeLb();
+    else if (e.key === "ArrowLeft") stepLb(-1);
+    else if (e.key === "ArrowRight") stepLb(1);
+  });
+  var touchX = null;
+  lb.addEventListener("touchstart", function(e){ touchX = e.changedTouches[0].clientX; }, { passive:true });
+  lb.addEventListener("touchend", function(e){
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 50) stepLb(dx < 0 ? 1 : -1);
+  }, { passive:true });
 
   /* ── checklist ── */
   var CHECK_KEY = "gwamegi2026:checklist:v1";
@@ -1034,6 +1271,13 @@
       { id:"gwamegi", t:"과메기", d:"손질·해동은 구입처 안내대로 준비해 오면 편해요." },
       { id:"anju", t:"안주", d:"김·쌈·마늘·쪽파처럼 가볍게 집어 먹을 것." },
       { id:"drink", t:"주류", d:"마실 만큼만. 남으면 각자 가져가요." }
+    ]},
+    { id:"bbq", items:[
+      { id:"meat", t:"고기", d:"삼겹살·목살 1인 200~300g. 6명이면 1.5~2kg이면 넉넉해요. 숯그릴 1세트는 6~8인용입니다." },
+      { id:"veg", t:"쌈채소·마늘·버섯", d:"상추·깻잎, 통마늘, 새송이버섯 — 씻어서 가져오면 바로 굽습니다." },
+      { id:"sauce", t:"쌈장·소금·기름장", d:"쌈장 한 통, 굵은소금, 참기름+소금. 후추 있으면 더 좋아요." },
+      { id:"foil", t:"포일·앞접시", d:"불판 갈 때 쓰는 포일과 고기 담을 앞접시. 그릴 옆에서 바로 집어 먹을 그릇이에요." },
+      { id:"cover", t:"겉옷·핫팩", d:"루프탑은 1~2°C. 난로·히터가 있지만 오래 구우면 추워요. 두꺼운 겉옷 하나씩." }
     ]}
   ];
   var ALL_ITEMS = [];
