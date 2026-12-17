@@ -13,7 +13,13 @@
 <meta property="og:title" content="과메기 파티 · 12.21(월) 18:00">
 <meta property="og:description" content="글램공간 논현점 루프탑 바베큐 — 오시는 길, 챙길 것, 장보기, 주차까지 한 번에.">
 <meta property="og:url" content="https://junemoe-jeong.github.io/gwamegi-party-2026/">
-<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="과메기 파티">
+<meta property="og:image" content="https://junemoe-jeong.github.io/gwamegi-party-2026/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="과메기 파티 · 12월 21일 월요일 18:00–24:00 · 글램공간 논현점 루프탑 바베큐">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://junemoe-jeong.github.io/gwamegi-party-2026/images/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%231a0d09'/%3E%3Ccircle cx='32' cy='34' r='13' fill='none' stroke='%23fb923c' stroke-width='3.2'/%3E%3Cpath d='M32 12v9M20 17l5 7M44 17l-5 7' stroke='%23fcd9a8' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <title>과메기 파티 · 12.21(월) 18:00 · 글램공간 논현점</title>
 <style>
@@ -203,8 +209,9 @@
   .callout__ico{width:26px;height:26px;border-radius:9px;display:grid;place-items:center;background:rgba(255,255,255,.5);color:var(--gold)}
   html[data-theme="dark"] .callout__ico{background:rgba(0,0,0,.25)}
   .callout__ico svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-  .callout b{display:block;font-size:13.5px;font-weight:750;margin-bottom:2px;color:var(--text)}
+  .callout > div > b{display:block;font-size:13.5px;font-weight:750;margin-bottom:2px;color:var(--text)}
   .callout p{margin:0;color:var(--text);opacity:.88}
+  .callout p b{display:inline;font-weight:750}
   .callout a{color:var(--text);font-weight:700}
 
   /* ── weather ── */
@@ -985,7 +992,10 @@
       document.getElementById("panel-" + t).hidden = (t !== name);
     });
     if (push && history.replaceState) history.replaceState(null, "", "#" + name);
-    if (push) window.scrollTo({ top: 0, behavior: "smooth" });
+    if (push){
+      var m = document.getElementById("main");
+      if (m) m.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   }
   TABS.forEach(function(t){
     document.getElementById("tab-" + t).addEventListener("click", function(){ showTab(t, true); });
