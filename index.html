@@ -330,6 +330,8 @@
   /* ── role split ── */
   .roles{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
   @media(max-width:640px){.roles{grid-template-columns:1fr}}
+  .roles--solo{grid-template-columns:1fr;margin-top:10px}
+  @media(max-width:640px){.roles--solo{margin-top:8px}}
   .role{display:flex;flex-direction:column;gap:5px;padding:12px 13px;border-radius:13px;background:var(--card-2);border:1px solid var(--line)}
   .role__top{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:6px 8px}
   .role__top b{font-size:13.6px;font-weight:760;letter-spacing:-.02em}
@@ -673,7 +675,7 @@
         </li>
         <li>
           <time>19:30</time>
-          <div class="ev ev--star"><b>루프탑으로 올라가 숯불 바베큐</b><small>그릴에 숯 피우고 고기·마늘·버섯 굽습니다. 위층이라 <b>겉옷 챙겨 올라오세요.</b></small></div>
+          <div class="ev ev--star"><b>루프탑에서 고기 굽기</b><small>그릴에 숯 피우고 고기·마늘·버섯을 굽습니다. <b>구운 고기는 접시에 담아 5층 실내로 내려와</b> 과메기와 함께 — 바깥에 오래 있을 필요 없어요. 위층이라 겉옷은 챙겨 올라오세요.</small></div>
         </li>
         <li>
           <time>24:00</time>
@@ -682,6 +684,14 @@
       </ul>
       <p class="tl__note">그 사이 순서는 그날 분위기대로. 불판과 그릴은 하나씩 번갈아 쓰면 됩니다.</p>
     </article>
+
+    <div class="callout" style="margin-top:14px">
+      <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M12 3c2.4 2.8 4.5 5 4.5 8a4.5 4.5 0 0 1-9 0c0-1.6.8-2.8 1.5-4"/><path d="M9 21h6"/></svg></span>
+      <div>
+        <b>12월 바베큐는 ‘루프탑에서 굽고, 5층에서 먹기’</b>
+        <p>12/21 저녁은 1~2°C입니다. 고기는 루프탑에서 굽고, 다 구운 고기는 접시에 담아 따뜻한 <b>5층 실내</b>로 내려와 과메기·김·쌈과 함께 먹는 쪽을 권합니다. 구울 사람을 두 명쯤 정해 번갈아 서면 실내에 있는 사람은 기다리지 않고 먹을 수 있어요. 계단으로 오르내리니 <b>접시·집게는 쟁반에 한 번에</b> 담아 가고, 구운 고기는 <b>호일</b>로 덮어 두면 금방 식지 않습니다.</p>
+      </div>
+    </div>
 
     <div class="sec-h"><h2>오늘의 날씨</h2><span>루프탑이라 밤엔 춥습니다</span></div>
     <article class="card wx">
@@ -697,7 +707,7 @@
       <p class="wx__src">2026-12-17 오후 확인, 애플 날씨 예보 · <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.2c-1-1.4-2.6-2-4-1.6C5.6 6.2 4.4 8.8 4.9 11.8c.5 3 2.6 6.4 4.6 6.4.9 0 1.4-.5 2.5-.5s1.6.5 2.5.5c2 0 4.1-3.4 4.6-6.4.5-3-.7-5.6-3.1-6.2-1.4-.4-3 .2-4 1.6z"/><path d="M12.5 6.3c.2-1.5 1.3-2.6 2.8-2.9.1 1.6-1 2.8-2.8 2.9z"/></svg>Weather</a></p>
     </article>
 
-    <div class="sec-h"><h2>챙길 것</h2><span>역할 분담 + 함께 챙길 것</span></div>
+    <div class="sec-h"><h2>챙길 것</h2><span>역할 분담 · 당일 구매 · 각자 지참</span></div>
     <article class="card place">
       <div class="roles">
         <div class="role">
@@ -709,7 +719,18 @@
           <div class="role__item">과메기<small>과메기·김·쌈·초장 등</small></div>
         </div>
       </div>
-      <p>현장에 숯그릴·참숯·불판·석쇠·집게·식가위·토치·<b>호일</b>·종이컵·와인잔 10개까지 있습니다. <b>주류·음료, 일회용 접시·수저, 물티슈·키친타월, 겉옷·핫팩</b>만 함께 챙겨 오세요.</p>
+      <div class="roles roles--solo">
+        <div class="role">
+          <div class="role__top"><b>일회용품 &amp; 기본 주류</b><span class="role__tag">당일 마트에서</span></div>
+          <div class="role__item">그날 상황 보고 즐거운마트 잠원점에서 한 번에<small>일회용 접시 · 수저·젓가락 · 물티슈·키친타월 · 필요하면 소주잔 · 기본 주류와 음료. 도보 1분이고 <b>2만 원 이상이면 파티룸 문 앞까지 배달</b>해 줘서 계단으로 들고 올라갈 필요가 없어요.</small></div>
+        </div>
+        <div class="role">
+          <div class="role__top"><b>추가 주류</b><span class="role__tag">각자 지참</span></div>
+          <div class="role__item">마시고 싶은 술은 각자 취향껏<small>와인·위스키·특정 맥주 등. 도보 5분 앤드류와인샵(월–토 11:30–22:00)에서 사 와도 됩니다. 현장에 와인잔 10개와 오프너가 있어요.</small></div>
+        </div>
+      </div>
+      <p>현장에 숯그릴·참숯·불판·석쇠·집게·식가위·토치·<b>호일</b>·종이컵·와인잔 10개·오프너까지 있습니다. 무거운 건 들고 오지 말고 <b>일회용품·기본 주류는 당일 마트에서, 추가 주류와 겉옷·핫팩은 각자</b> 챙기면 됩니다.</p>
+      <p style="margin-top:10px;font-size:12.8px;color:var(--muted);line-height:1.6">강기정 · 최유리 부부는 따로 정해진 품목 없이, 당일 마트 장보기나 취향껏 추가 주류를 함께 챙기면 됩니다.</p>
       <div class="place__links">
         <button class="btn btn--primary" data-goto="check">준비물 체크리스트 열기</button>
         <button class="btn" data-goto="shop">장보기 보기</button>
@@ -825,20 +846,30 @@
         <div class="role__item">과메기<small>과메기·김·쌈·초장 등</small></div>
       </div>
     </div>
-    <p class="note" style="margin-top:12px">강기정 · 최유리 부부는 아직 정해진 품목이 없어요. 아래 <b>함께 챙길 것</b> 중에서 편한 걸로 챙겨 오시면 됩니다.</p>
+    <div class="roles roles--solo">
+      <div class="role">
+        <div class="role__top"><b>일회용품 &amp; 기본 주류</b><span class="role__tag">당일 마트에서</span></div>
+        <div class="role__item">그날 상황 보고 즐거운마트 잠원점에서 한 번에<small>일회용 접시 · 수저·젓가락 · 물티슈·키친타월 · 필요하면 소주잔 · 기본 주류와 음료. 도보 1분, <b>2만 원 이상이면 파티룸 문 앞까지 배달</b>이라 5층 계단으로 들고 올라가지 않아도 됩니다.</small></div>
+      </div>
+      <div class="role">
+        <div class="role__top"><b>추가 주류</b><span class="role__tag">각자 지참</span></div>
+        <div class="role__item">마시고 싶은 술은 각자 취향껏<small>와인·위스키·특정 맥주 등. 도보 5분 앤드류와인샵(월–토 11:30–22:00)에서 사 와도 됩니다. 현장에 와인잔 10개와 오프너가 있어요.</small></div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:12px">강기정 · 최유리 부부는 따로 정해진 품목 없이, 당일 마트 장보기나 취향껏 추가 주류를 함께 챙기면 됩니다.</p>
 
     <article class="card progress" style="margin-top:18px">
-      <div class="progress__row"><b>공동 준비물</b><span id="progText">0 / 6</span></div>
+      <div class="progress__row"><b>준비물 체크</b><span id="progText">0 / 7</span></div>
       <div class="bar"><i id="progBar"></i></div>
     </article>
 
-    <div class="grouphead"><h3>함께 챙길 것</h3><span id="count-shared">0 / 5</span></div>
-    <ul class="check" id="check-shared"></ul>
+    <div class="grouphead"><h3>당일 즐거운마트 구매</h3><span id="count-mart">0 / 5</span></div>
+    <ul class="check" id="check-mart"></ul>
 
-    <div class="grouphead"><h3>루프탑 대비</h3><span id="count-cold">0 / 1</span></div>
-    <ul class="check" id="check-cold"></ul>
+    <div class="grouphead"><h3>각자 챙길 것</h3><span id="count-each">0 / 2</span></div>
+    <ul class="check" id="check-each"></ul>
 
-    <p class="note">국물 요리(라면·탕)를 끓일 때만 <b>버너용 부탄가스와 일회용 냄비</b>를 따로 챙기면 됩니다. 숯불 바베큐와 과메기만이면 현장 그릴·버너로 충분해요.</p>
+    <p class="note">일회용품과 기본 주류는 <b>도보 1분 즐거운마트 잠원점</b>에서 2만 원 이상 사면 파티룸 문 앞까지 배달됩니다. 라면·탕 같은 국물 요리는 계획에 없으니 부탄가스나 냄비는 따로 챙기지 않아도 됩니다.</p>
 
     <button class="reset" id="resetBtn">체크 모두 지우기</button>
 
@@ -861,6 +892,7 @@
       <span class="sup">호일</span>
       <span class="sup">아이스박스</span>
       <span class="sup">와인잔 10개</span>
+      <span class="sup">와인 오프너</span>
       <span class="sup">쟁반·채반</span>
       <span class="sup">루프탑 난로·히터</span>
       <span class="sup">파라솔</span>
@@ -881,7 +913,7 @@
       <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M3 6h18l-2 13H5L3 6z"/><path d="M8 6V4h8v2"/></svg></span>
       <div>
         <b>2만 원 이상 사면 문 앞까지 배송</b>
-        <p>즐거운마트 잠원점에서 술·고기·식재료·일회용품을 사고 <b>2만 원</b>을 넘기면 파티룸 문 앞으로 보내 줍니다. 먼저 장 보고 가볍게 오세요.</p>
+        <p>즐거운마트 잠원점에서 술·고기·식재료·일회용품을 사고 <b>2만 원</b>을 넘기면 파티룸 문 앞으로 보내 줍니다. <b>일회용품(접시·수저·물티슈·키친타월)과 기본 주류·음료는 여기서 한 번에</b> 사서 배달시키고, 특별히 마시고 싶은 술만 각자 챙겨 오세요.</p>
       </div>
     </div>
 
@@ -909,7 +941,7 @@
           </div>
           <span class="badge b-walk">도보 5분</span>
         </div>
-        <p>월–토 11:30 – 22:00 · <b>일요일 휴무</b><br>와인 한 병 곁들이고 싶을 때</p>
+        <p>월–토 11:30 – 22:00 · <b>일요일 휴무</b><br>각자 마실 와인을 사 오기 좋은 곳</p>
         <div class="place__links">
           <a class="btn" href="https://naver.me/x8livfQw" target="_blank" rel="noopener">지도에서 보기</a>
         </div>
@@ -1313,16 +1345,17 @@
   }, { passive:true });
 
   /* ── checklist ── */
-  var CHECK_KEY = "gwamegi2026:checklist:v2";
+  var CHECK_KEY = "gwamegi2026:checklist:v3";
   var GROUPS = [
-    { id:"shared", items:[
-      { id:"drink", t:"주류·음료", d:"마실 만큼만. 남으면 각자 챙겨 가요." },
-      { id:"plate", t:"일회용 접시", d:"넉넉히. 주방에 싱크대가 없어 설거지가 안 되니 그릇은 넉넉하게 챙겨 오세요." },
+    { id:"mart", items:[
+      { id:"plate", t:"일회용 접시", d:"주방에 싱크대가 없어 설거지가 안 됩니다. 넉넉히 사 두세요." },
       { id:"cutlery", t:"일회용 수저·젓가락", d:"사람 수보다 여유 있게." },
       { id:"wipe", t:"물티슈·키친타월", d:"손 닦기와 기름·불판 정리용." },
-      { id:"sojucup", t:"소주잔 (필요 시)", d:"현장에는 종이컵과 와인잔 10개가 있어요. 소주잔이 필요하면 챙겨 오세요." }
+      { id:"drink", t:"기본 주류·음료", d:"소주·맥주·물·탄산 정도. 그날 분위기 보고 마실 만큼만." },
+      { id:"sojucup", t:"소주잔 (필요 시)", d:"현장에는 종이컵과 와인잔 10개가 있어요. 소주로 간다면 같이." }
     ]},
-    { id:"cold", items:[
+    { id:"each", items:[
+      { id:"own", t:"취향껏 추가 주류", d:"와인·위스키·특정 맥주 등. 남으면 각자 챙겨 가요." },
       { id:"cover", t:"따뜻한 겉옷·핫팩", d:"12/21 저녁 루프탑은 1~2°C. 난로·히터가 있어도 오래 구우면 추워요." }
     ]}
   ];
