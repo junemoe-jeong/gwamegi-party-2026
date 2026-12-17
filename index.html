@@ -203,11 +203,18 @@
   .callout{
     display:grid;grid-template-columns:26px 1fr;gap:11px;
     padding:14px 15px;border-radius:var(--r-md);margin-bottom:14px;
-    background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 26%,transparent);
+    background:var(--gold-soft);
+    border:1px solid var(--line);
     font-size:13px;line-height:1.6;
   }
-  .callout__ico{width:26px;height:26px;border-radius:9px;display:grid;place-items:center;background:rgba(255,255,255,.5);color:var(--gold)}
-  html[data-theme="dark"] .callout__ico{background:rgba(0,0,0,.25)}
+  @supports (background:color-mix(in srgb,red 10%,white)){
+    .callout{
+      background:color-mix(in srgb,var(--accent) 11%,var(--card));
+      border-color:color-mix(in srgb,var(--accent) 28%,var(--line));
+    }
+  }
+  .callout__ico{width:26px;height:26px;border-radius:9px;display:grid;place-items:center;background:rgba(255,255,255,.5);color:var(--accent)}
+  html[data-theme="dark"] .callout__ico{background:rgba(255,255,255,.07)}
   .callout__ico svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
   .callout > div > b{display:block;font-size:13.5px;font-weight:750;margin-bottom:2px;color:var(--text)}
   .callout p{margin:0;color:var(--text);opacity:.88}
