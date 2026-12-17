@@ -793,6 +793,10 @@
   <footer>
     <p><b>2026 과메기 파티</b> · 12.21 MON · 글램공간 논현점 루프탑 바베큐</p>
     <p>문의 <a href="tel:050713940646">0507-1394-0646</a> · 이 페이지는 링크를 받은 분께만 공유해 주세요.</p>
+    <p style="margin-top:10px"><button class="btn" id="footerShare" style="font-size:12px">
+      <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+      친구에게 공유하기
+    </button></p>
   </footer>
 </main>
 
@@ -923,6 +927,7 @@
     document.body.classList.remove("sheet-open");
   }
   document.getElementById("shareBtn").addEventListener("click", openSheet);
+  document.getElementById("footerShare").addEventListener("click", openSheet);
   document.getElementById("sheetX").addEventListener("click", closeSheet);
   sheet.addEventListener("click", function(e){ if (e.target === sheet) closeSheet(); });
   document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeSheet(); });
