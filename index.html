@@ -340,14 +340,16 @@
   .role__item small{display:block;margin-top:3px;font-size:12.2px;font-weight:400;color:var(--muted);line-height:1.5}
 
   /* ── 술 사진 썸네일 ── */
+  .wine{display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:11px;align-items:start}
+  @media(max-width:480px){.wine{grid-template-columns:minmax(0,1fr) 96px;gap:9px}}
   .wine__han{font-size:11.6px;font-weight:600;color:var(--muted);white-space:nowrap}
   .wine__ph{
-    position:relative;display:block;width:100%;max-width:238px;aspect-ratio:4/3;margin-top:7px;padding:0;
+    position:relative;display:block;width:100%;aspect-ratio:5/7;margin-top:2px;padding:0;
     border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg-soft);
     box-shadow:var(--shadow-sm);-webkit-tap-highlight-color:transparent;transition:transform .18s ease;
   }
   .wine__ph:active{transform:scale(.995)}
-  .wine__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 34%;display:block;transition:transform .4s ease}
+  .wine__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block;transition:transform .4s ease}
   .wine__ph:hover img{transform:scale(1.03)}
   .wine__zoom{
     position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
@@ -763,7 +765,8 @@
         <div class="role">
           <div class="role__top"><b>정준모 · 김시현 부부</b><span class="role__tag">고기 · 수정방 8호</span></div>
           <div class="role__item">고기 &amp; 고기 반찬<small>삼겹살·목살 등 1.5~2kg, 쌈채소·마늘·버섯, 쌈장·소금·기름장</small></div>
-          <div class="role__item">수정방 8호 <span class="wine__han">水井坊 臻酿八号</span><small>농향형 백주(바이주), 52도 · 500mL 두 병. 잔은 현장 종이컵으로 충분해요.</small>
+          <div class="role__item wine">
+            <div>수정방 8호 <span class="wine__han">水井坊 臻酿八号</span><small>농향형 백주(바이주), 52도 · 500mL 두 병. 잔은 현장 종이컵으로 충분해요.</small></div>
             <button class="wine__ph" data-photo="8" aria-label="수정방 8호 사진 크게 보기">
               <img src="images/suijingfang-8.jpg" alt="수정방 8호(水井坊 臻酿八号) 농향형 백주 52도 500mL 상자 두 개" loading="lazy" width="700" height="983">
               <span class="wine__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
@@ -888,7 +891,8 @@
       <div class="role">
         <div class="role__top"><b>정준모 · 김시현 부부</b><span class="role__tag">고기 · 수정방 8호</span></div>
         <div class="role__item">고기 &amp; 고기 반찬<small>삼겹살·목살 등 1.5~2kg, 쌈채소·마늘·버섯, 쌈장·소금·기름장</small></div>
-        <div class="role__item">수정방 8호 <span class="wine__han">水井坊 臻酿八号</span><small>농향형 백주(바이주), 52도 · 500mL 두 병. 잔은 현장 종이컵으로 충분해요.</small>
+        <div class="role__item wine">
+          <div>수정방 8호 <span class="wine__han">水井坊 臻酿八号</span><small>농향형 백주(바이주), 52도 · 500mL 두 병. 잔은 현장 종이컵으로 충분해요.</small></div>
           <button class="wine__ph" data-photo="8" aria-label="수정방 8호 사진 크게 보기">
             <img src="images/suijingfang-8.jpg" alt="수정방 8호(水井坊 臻酿八号) 농향형 백주 52도 500mL 상자 두 개" loading="lazy" width="700" height="983">
             <span class="wine__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
