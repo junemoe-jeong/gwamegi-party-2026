@@ -1550,7 +1550,7 @@
     var base = pageUrl();
     if (!bring.length) return base;
     var packed = bring.map(function(it){ return [it.who || "", it.what]; });
-    return base + "?bring=" + encodeURIComponent(JSON.stringify(packed));
+    return base + "?bring=" + encodeURIComponent(JSON.stringify(packed)) + "#check";
   }
   document.getElementById("bringCopy").addEventListener("click", function(){
     copyText(bringLink(), bring.length ? "목록 포함 링크를 복사했어요" : "링크를 복사했어요 — 보낼 목록이 아직 없습니다");
