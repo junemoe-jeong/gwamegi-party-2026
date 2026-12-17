@@ -1,0 +1,1083 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#160d09" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbf6f1" media="(prefers-color-scheme: light)">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="과메기 파티">
+<meta property="og:type" content="website">
+<meta property="og:title" content="과메기 파티 · 12.21(월) 18:00">
+<meta property="og:description" content="글램공간 논현점 루프탑 바베큐 — 오시는 길, 챙길 것, 장보기, 주차까지 한 번에.">
+<meta property="og:url" content="https://junemoe-jeong.github.io/gwamegi-party-2026/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%231a0d09'/%3E%3Ccircle cx='32' cy='34' r='13' fill='none' stroke='%23fb923c' stroke-width='3.2'/%3E%3Cpath d='M32 12v9M20 17l5 7M44 17l-5 7' stroke='%23fcd9a8' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>과메기 파티 · 12.21(월) 18:00 · 글램공간 논현점</title>
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{
+    --bg:#fbf6f1; --bg-soft:#f6ece3; --card:#ffffff; --card-2:#fdf8f3;
+    --text:#22160f; --muted:#7c6a5c; --line:#efe2d6;
+    --accent:#c2410c; --accent-ink:#fff8f4; --accent-soft:#ffe6d5;
+    --gold:#a16207; --gold-soft:#fdf0cd;
+    --green:#0f766e; --green-soft:#dcf5f0;
+    --shadow-lg:0 24px 50px -32px rgba(34,22,15,.42);
+    --shadow-sm:0 8px 20px -16px rgba(34,22,15,.45);
+    --r-lg:20px; --r-md:14px; --r-sm:10px;
+    --bar:rgba(255,255,255,.84); --bar-line:rgba(34,22,15,.08);
+  }
+  html[data-theme="dark"]{
+    --bg:#100c0a; --bg-soft:#150f0c; --card:#1b1512; --card-2:#161110;
+    --text:#f6ede5; --muted:#b1a094; --line:#2f2420;
+    --accent:#fb923c; --accent-ink:#2a1206; --accent-soft:#3a2117;
+    --gold:#f0c16a; --gold-soft:#3b2c14;
+    --green:#5eead4; --green-soft:#12312e;
+    --shadow-lg:0 30px 60px -40px rgba(0,0,0,.9);
+    --shadow-sm:0 10px 24px -18px rgba(0,0,0,.9);
+    --bar:rgba(24,18,15,.8); --bar-line:rgba(255,255,255,.08);
+  }
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+    font-size:16px; line-height:1.55; letter-spacing:-.01em;
+    word-break:keep-all; overflow-wrap:break-word;
+    padding-bottom:calc(104px + env(safe-area-inset-bottom));
+    -webkit-font-smoothing:antialiased;
+    transition:background .35s ease,color .35s ease;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 18px}
+  a{color:inherit}
+  button{font:inherit;color:inherit;cursor:pointer}
+
+  /* ── hero ── */
+  .hero{
+    position:relative; overflow:hidden; color:#fdf1e6;
+    background:
+      radial-gradient(120% 92% at 10% -12%, rgba(251,146,60,.42), transparent 56%),
+      radial-gradient(92% 82% at 102% -2%, rgba(190,24,93,.30), transparent 62%),
+      linear-gradient(160deg,#1a0d09 0%,#24120c 46%,#2c150e 100%);
+    padding:calc(18px + env(safe-area-inset-top)) 0 24px;
+    border-bottom:1px solid rgba(255,255,255,.06);
+  }
+  .hero::after{
+    content:""; position:absolute; inset:auto -10% -60% -10%; height:220px;
+    background:radial-gradient(56% 100% at 50% 0%, rgba(251,146,60,.30), transparent 72%);
+    pointer-events:none;
+  }
+  .hero__glow{
+    position:absolute; right:-70px; top:-60px; width:230px; height:230px; border-radius:50%;
+    background:radial-gradient(circle,rgba(252,211,160,.24),transparent 68%); pointer-events:none;
+  }
+  .hero__row{display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative;z-index:1}
+  .brand{display:flex;align-items:center;gap:9px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(253,241,230,.66);white-space:nowrap;min-width:0}
+  .brand__sub{overflow:hidden;text-overflow:ellipsis}
+  @media(max-width:470px){.brand__sub{display:none}}
+  .brand b{color:#fff;font-weight:750;letter-spacing:.02em;text-transform:none;font-size:13px}
+  .brand__dot{width:7px;height:7px;border-radius:50%;background:#fb923c;box-shadow:0 0 0 4px rgba(251,146,60,.2)}
+  .tools{display:flex;gap:8px}
+  .icon-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    min-width:40px;height:40px;padding:0 12px;border-radius:12px;
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);
+    color:#fdf1e6;transition:transform .15s ease,background .2s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .icon-btn:hover{background:rgba(255,255,255,.18)}
+  .icon-btn:active{transform:scale(.96)}
+  .icon-btn svg{width:18px;height:18px}
+  .hero h1{
+    position:relative;z-index:1;
+    margin:18px 0 8px; font-size:clamp(31px,8.8vw,46px); line-height:1.12;
+    font-weight:820; letter-spacing:-.045em;
+  }
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(100deg,#ffe1b8,#fb923c 62%,#f472b6 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero__sub{position:relative;z-index:1;margin:0;color:rgba(253,241,230,.74);font-size:14.5px;letter-spacing:-.015em}
+  .hero__meta{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .pill{
+    display:inline-flex;align-items:center;gap:7px;
+    padding:7px 12px;border-radius:999px;font-size:12.5px;font-weight:650;
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);
+    color:rgba(253,241,230,.92);white-space:nowrap;
+  }
+  .pill--accent{background:rgba(251,146,60,.18);border-color:rgba(251,146,60,.38);color:#ffd7b0}
+  .countdown{
+    position:relative;z-index:1;margin-top:18px;display:flex;align-items:center;gap:13px;
+    padding:14px 16px;border-radius:16px;
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);
+    backdrop-filter:blur(8px);
+  }
+  .countdown__num{font-size:27px;font-weight:820;letter-spacing:-.05em;color:#fff;line-height:1;white-space:nowrap;flex:0 0 auto}
+  .countdown__num small{font-size:12px;font-weight:750;margin-left:2px;color:rgba(255,255,255,.6)}
+  .countdown__t{font-size:13px;color:rgba(253,241,230,.78);line-height:1.42}
+  .countdown__t b{display:block;color:#fff;font-size:13.5px;font-weight:700}
+
+  /* ── panels ── */
+  main{padding-top:22px;scroll-margin-top:14px}
+  .panel[hidden]{display:none}
+  .panel{animation:fade .28s ease both}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+  .sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:26px 0 12px}
+  .sec-h:first-child{margin-top:4px}
+  .sec-h h2{margin:0;font-size:17.5px;font-weight:770;letter-spacing:-.025em}
+  .sec-h span{font-size:12.5px;color:var(--muted)}
+
+  .grid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);
+    box-shadow:var(--shadow-sm);
+  }
+
+  /* ── intro ── */
+  .meaning{
+    position:relative;overflow:hidden;margin-bottom:14px;padding:20px 20px 18px;
+    background:linear-gradient(155deg,rgba(251,146,60,.12),rgba(251,146,60,0) 58%),var(--card);
+  }
+  .meaning::after{
+    content:"";position:absolute;right:-58px;top:-66px;width:170px;height:170px;border-radius:50%;
+    background:radial-gradient(circle,rgba(251,146,60,.22),transparent 70%);pointer-events:none;
+  }
+  .meaning__kicker{
+    display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--accent);
+  }
+  .meaning__kicker::before{content:"";width:16px;height:1.5px;border-radius:2px;background:var(--accent);opacity:.7}
+  .meaning h2{margin:9px 0 0;font-size:20px;font-weight:790;letter-spacing:-.03em;line-height:1.36}
+  .meaning .lead{margin:10px 0 0;font-size:13.8px;color:var(--muted);line-height:1.68}
+  .meaning__chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
+  .chip{
+    display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:999px;
+    background:var(--card-2);border:1px solid var(--line);font-size:12.3px;font-weight:650;color:var(--text);
+  }
+  .chip svg{width:13px;height:13px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  @media(max-width:560px){.meaning{padding:18px 16px 16px}.meaning h2{font-size:19px}}
+
+  /* ── info cards ── */
+  .info{padding:16px 16px 14px;display:flex;flex-direction:column;gap:6px}
+  .info__top{display:flex;align-items:center;gap:9px;font-size:11.5px;font-weight:750;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+  .info__ico{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+  .info__ico svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .info strong{font-size:15.5px;font-weight:730;letter-spacing:-.02em}
+  .info p{margin:0;font-size:13.3px;color:var(--muted);line-height:1.55}
+  .info a.link,.link{
+    margin-top:4px;align-self:flex-start;display:inline-flex;align-items:center;gap:5px;
+    font-size:12.5px;font-weight:680;color:var(--accent);text-decoration:none;padding:5px 0;
+    background:none;border:0;
+  }
+  .info a.link:hover,.link:hover{text-decoration:underline}
+
+  /* ── timeline ── */
+  .day{padding:18px 18px 10px;margin-bottom:14px}
+  .tl{list-style:none;margin:0;padding:0;position:relative}
+  .tl li{display:grid;grid-template-columns:62px 1fr;gap:12px;padding-bottom:16px;position:relative}
+  .tl li::before{content:"";position:absolute;left:77px;top:9px;bottom:-4px;width:1px;background:var(--line)}
+  .tl li:last-child::before{display:none}
+  .tl time{font-variant-numeric:tabular-nums;font-size:12px;font-weight:780;color:var(--muted);padding-top:2px}
+  .tl .ev{position:relative;padding-left:16px;font-size:14px;line-height:1.5}
+  .tl .ev::before{
+    content:"";position:absolute;left:-1px;top:6px;width:9px;height:9px;border-radius:50%;
+    background:var(--card);border:2px solid var(--accent);
+  }
+  .tl .ev--star::before{background:var(--gold);border-color:var(--gold)}
+  .tl .ev b{font-weight:700}
+  .tl .ev small{display:block;color:var(--muted);font-size:12.4px;margin-top:2px;line-height:1.5}
+  .tl__note{margin:2px 0 4px;padding-top:12px;border-top:1px dashed var(--line);font-size:12.2px;color:var(--muted);line-height:1.6}
+
+  /* ── callout ── */
+  .callout{
+    display:grid;grid-template-columns:26px 1fr;gap:11px;
+    padding:14px 15px;border-radius:var(--r-md);margin-bottom:14px;
+    background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 26%,transparent);
+    font-size:13px;line-height:1.6;
+  }
+  .callout__ico{width:26px;height:26px;border-radius:9px;display:grid;place-items:center;background:rgba(255,255,255,.5);color:var(--gold)}
+  html[data-theme="dark"] .callout__ico{background:rgba(0,0,0,.25)}
+  .callout__ico svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .callout b{display:block;font-size:13.5px;font-weight:750;margin-bottom:2px;color:var(--text)}
+  .callout p{margin:0;color:var(--text);opacity:.88}
+  .callout a{color:var(--text);font-weight:700}
+
+  /* ── weather ── */
+  .wx{padding:16px 16px 13px;margin-bottom:14px}
+  .wx__head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .wx__kick{display:flex;align-items:center;gap:8px;font-size:11.5px;font-weight:750;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+  .wx__kick svg{width:15px;height:15px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .wx__row{display:flex;align-items:flex-end;gap:18px;margin-top:9px;flex-wrap:wrap}
+  .wx__t{display:flex;align-items:baseline;gap:5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .wx__t b{font-size:23px;font-weight:800;letter-spacing:-.04em}
+  .wx__t span{font-size:11.5px;color:var(--muted);font-weight:650}
+  .wx__d{font-size:12.5px;color:var(--muted);line-height:1.55}
+  .wx__d b{color:var(--text);font-weight:700}
+  .wx__src{margin:11px 0 0;padding-top:9px;border-top:1px dashed var(--line);font-size:10.5px;color:var(--muted);opacity:.8;line-height:1.5}
+  .wx__src a{color:inherit}
+
+  /* ── places ── */
+  .places{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media(max-width:640px){.places{grid-template-columns:1fr}}
+  .place{padding:15px 16px 13px;display:flex;flex-direction:column;gap:7px}
+  .place__top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+  .place h3{margin:0;font-size:15px;font-weight:740;letter-spacing:-.02em;line-height:1.38}
+  .place .kind{font-size:10.8px;font-weight:750;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+  .place p{margin:0;font-size:13px;color:var(--muted);line-height:1.55}
+  .place p b{color:var(--text);font-weight:700}
+  .badge{flex:0 0 auto;font-size:10.5px;font-weight:760;padding:4px 9px;border-radius:999px;white-space:nowrap;line-height:1.2}
+  .b-walk{background:var(--green-soft);color:var(--green)}
+  .b-ship{background:var(--gold-soft);color:var(--gold)}
+  .b-park{background:var(--accent-soft);color:var(--accent)}
+  .place__links{display:flex;flex-wrap:wrap;gap:8px;margin-top:5px}
+  .btn{
+    display:inline-flex;align-items:center;gap:6px;text-decoration:none;
+    padding:8px 12px;border-radius:10px;font-size:12.5px;font-weight:680;
+    border:1px solid var(--line);background:var(--card-2);color:var(--text);
+    transition:.18s;-webkit-tap-highlight-color:transparent;
+  }
+  .btn:hover{border-color:var(--accent);color:var(--accent)}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+  .btn--primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .btn--primary:hover{color:var(--accent-ink);filter:brightness(1.06)}
+  .btn--block{width:100%;justify-content:center;padding:11px 12px;font-size:13.5px}
+
+  /* ── steps ── */
+  .steps{counter-reset:s;list-style:none;margin:0;padding:2px 0 0;display:flex;flex-direction:column;gap:0}
+  .steps li{
+    counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:12px;
+    padding:13px 0;border-top:1px dashed var(--line);font-size:13.6px;line-height:1.55;
+  }
+  .steps li:first-child{border-top:0;padding-top:2px}
+  .steps li::before{
+    content:counter(s);width:26px;height:26px;border-radius:9px;display:grid;place-items:center;
+    background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;
+  }
+  .steps b{font-weight:720}
+  .steps small{display:block;margin-top:2px;color:var(--muted);font-size:12.3px;line-height:1.5}
+
+  /* ── facts table ── */
+  .facts{margin:0;display:grid;grid-template-columns:74px minmax(0,1fr);gap:7px 12px;font-size:13.2px;line-height:1.55}
+  .facts dt{color:var(--muted);font-weight:720;font-size:11.5px;padding-top:2px;letter-spacing:.02em}
+  .facts dd{margin:0}
+  .facts dd b{font-weight:720}
+
+  /* ── checklist ── */
+  .progress{padding:15px 16px;margin-bottom:14px}
+  .progress__row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}
+  .progress__row b{font-size:14.5px;font-weight:720}
+  .progress__row span{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .bar{height:8px;border-radius:99px;background:var(--card-2);overflow:hidden;border:1px solid var(--line)}
+  .bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--gold));transition:width .35s ease}
+  .check{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+  .check li{display:block}
+  .check label{
+    display:flex;gap:12px;align-items:flex-start;padding:14px 15px;border-radius:14px;
+    background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow-sm);
+    cursor:pointer;transition:.18s;-webkit-tap-highlight-color:transparent;
+  }
+  .check label:active{transform:scale(.995)}
+  .check input{position:absolute;opacity:0;pointer-events:none}
+  .check .box{
+    flex:0 0 auto;width:22px;height:22px;border-radius:7px;border:2px solid var(--muted);opacity:.55;
+    display:grid;place-items:center;margin-top:1px;transition:.18s;
+  }
+  .check .box svg{width:13px;height:13px;stroke:var(--accent-ink);stroke-width:3;fill:none;opacity:0;transition:.18s}
+  .check .txt{display:flex;flex-direction:column;gap:2px}
+  .check .txt b{font-size:14px;font-weight:700;letter-spacing:-.01em}
+  .check .txt small{font-size:12.5px;color:var(--muted);line-height:1.5}
+  .check input:checked ~ .box{background:var(--accent);border-color:var(--accent);opacity:1}
+  .check input:checked ~ .box svg{opacity:1}
+  .check input:checked ~ .txt b{text-decoration:line-through;color:var(--muted)}
+  .check label.done{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:linear-gradient(0deg,rgba(251,146,60,.05),rgba(251,146,60,.05)),var(--card)}
+  .reset{margin:12px 0 0;font-size:12.5px;color:var(--muted);background:none;border:0;text-decoration:underline;padding:6px 0}
+  .grouphead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:20px 0 9px}
+  .grouphead h3{margin:0;font-size:14.5px;font-weight:760;letter-spacing:-.02em}
+  .grouphead span{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+  /* ── supply chips ── */
+  .supplies{display:flex;flex-wrap:wrap;gap:7px;padding:15px 16px}
+  .sup{
+    display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:10px;
+    background:var(--card-2);border:1px solid var(--line);font-size:12.5px;font-weight:650;
+  }
+  .sup::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.75}
+
+  /* ── note ── */
+  .note{
+    margin-top:14px;padding:12px 14px;border-radius:12px;font-size:12.4px;line-height:1.6;
+    background:var(--card-2);border:1px solid var(--line);color:var(--muted);
+  }
+  .note b{color:var(--text);font-weight:700}
+  .note a{color:var(--accent);font-weight:680;text-decoration:none}
+  .note a:hover{text-decoration:underline}
+
+  /* ── tab bar ── */
+  .tabbar{
+    position:fixed;z-index:40;left:50%;transform:translateX(-50%);
+    bottom:calc(14px + env(safe-area-inset-bottom));
+    width:min(520px,calc(100% - 20px));
+    display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;padding:6px 5px;
+    background:var(--bar);border:1px solid var(--bar-line);border-radius:22px;
+    backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);
+    box-shadow:0 18px 40px -24px rgba(0,0,0,.55);
+  }
+  .tabbar button{
+    border:0;background:transparent;border-radius:14px;padding:8px 1px 7px;min-width:0;
+    display:flex;flex-direction:column;align-items:center;gap:3px;
+    font-size:10.5px;font-weight:720;color:var(--muted);letter-spacing:-.02em;white-space:nowrap;
+    transition:.2s;-webkit-tap-highlight-color:transparent;
+  }
+  .tabbar button svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+  @media(max-width:430px){.tabbar button{font-size:10px;padding:7px 0 6px;letter-spacing:-.035em}.tabbar button svg{width:20px;height:20px}}
+  @media(max-width:360px){.tabbar button{font-size:9px;letter-spacing:-.045em}.tabbar button svg{width:18px;height:18px}}
+  .tabbar button[aria-selected="true"]{color:var(--accent)}
+  html[data-theme="dark"] .tabbar button[aria-selected="true"]{background:rgba(251,146,60,.12)}
+  html[data-theme="light"] .tabbar button[aria-selected="true"]{background:rgba(194,65,12,.08)}
+
+  footer{padding:26px 0 12px;text-align:center;font-size:11.5px;color:var(--muted);line-height:1.75}
+  footer b{color:var(--text);font-weight:700}
+
+  .toast{
+    position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,14px);
+    background:var(--text);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:13px;font-weight:680;
+    opacity:0;pointer-events:none;transition:.28s;z-index:80;white-space:nowrap;max-width:calc(100% - 32px);
+    overflow:hidden;text-overflow:ellipsis;
+  }
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  /* ── share sheet ── */
+  .sheet{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center;background:rgba(10,6,4,.62)}
+  .sheet[hidden]{display:none}
+  .sheet__panel{
+    width:100%;max-width:560px;background:var(--bg);border:1px solid var(--line);
+    border-radius:22px 22px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom));
+    box-shadow:var(--shadow-lg);animation:up .26s ease both;
+  }
+  @keyframes up{from{transform:translateY(16px);opacity:.6}to{transform:none;opacity:1}}
+  .sheet__head{display:flex;align-items:flex-start;gap:10px;margin-bottom:14px}
+  .sheet__kick{display:block;font-size:10.5px;font-weight:780;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+  .sheet h3{margin:3px 0 0;font-size:17px;font-weight:790;letter-spacing:-.03em}
+  .sheet__sub{display:block;margin-top:4px;font-size:12.3px;color:var(--muted);line-height:1.5}
+  .sheet__x{
+    margin-left:auto;flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);
+    background:var(--card-2);color:var(--text);display:grid;place-items:center;font-size:14px;line-height:1;
+  }
+  .sheet__acts{display:flex;flex-direction:column;gap:8px}
+  .sharebtn{
+    display:flex;align-items:center;gap:11px;width:100%;text-align:left;
+    padding:13px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);
+    font-size:14px;font-weight:680;transition:.18s;
+  }
+  .sharebtn:active{transform:scale(.995)}
+  .sharebtn svg{width:18px;height:18px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+  .sharebtn small{display:block;margin-top:1px;font-size:11.8px;font-weight:550;color:var(--muted);line-height:1.45}
+  .sharebtn__tx{min-width:0}
+  .urlbox{
+    margin-top:12px;padding:11px 12px;border-radius:12px;background:var(--card-2);border:1px dashed var(--line);
+    font-size:12px;color:var(--muted);word-break:break-all;line-height:1.5;
+  }
+  .urlbox b{color:var(--text);font-weight:680;font-size:11.5px;display:block;margin-bottom:3px;letter-spacing:.02em}
+  body.sheet-open{overflow:hidden}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero__row">
+      <div class="brand"><span class="brand__dot"></span><b>과메기 파티</b><span class="brand__sub">· 2026.12.21 MON</span></div>
+      <div class="tools">
+        <button class="icon-btn" id="shareBtn" aria-label="공유하기" title="공유하기">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+        </button>
+        <button class="icon-btn" id="themeBtn" aria-label="라이트/다크 전환" title="테마 전환">
+          <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <h1>12월 21일,<br><em>과메기</em> 파티</h1>
+    <p class="hero__sub">논현동 5층 루프탑에서 여섯이 모입니다 — 밤 6시부터 자정까지.</p>
+
+    <div class="hero__meta">
+      <span class="pill pill--accent">12/21 (월) 18:00 – 24:00</span>
+      <span class="pill">글램공간 논현점 · 루프탑 바베큐</span>
+      <span class="pill">6명</span>
+    </div>
+
+    <div class="countdown">
+      <div class="countdown__num" id="cdNum">D-4</div>
+      <div class="countdown__t"><b id="cdTitle">파티까지 4일</b><span id="cdSub">12/21(월) 18:00 · 논현역 7번 출구에서 도보 6분</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+
+  <!-- ───────── 홈 ───────── -->
+  <section class="panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+    <article class="card meaning">
+      <div class="meaning__kicker">2026 winter · gwamegi night</div>
+      <h2>꽁치가 맛있는 계절,<br>불판 올리고 한잔합니다</h2>
+      <p class="lead">겨울 과메기와 따뜻한 술 한잔을 위해 논현동 루프탑을 빌렸습니다. 오시는 길부터 챙길 것, 장보기, 주차까지 이 페이지 하나에 정리해 두었어요. 아래 탭에서 필요한 것만 보셔도 됩니다.</p>
+      <div class="meaning__chips">
+        <span class="chip"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>12월 21일 월요일</span>
+        <span class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>18:00 – 24:00</span>
+        <span class="chip"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>서초구 신반포로47길 9-15</span>
+      </div>
+    </article>
+
+    <div class="sec-h"><h2>한눈에</h2><span>확인된 안내만</span></div>
+    <div class="grid">
+      <article class="card info">
+        <div class="info__top">
+          <span class="info__ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg></span>
+          날짜 · 시간
+        </div>
+        <strong>12월 21일 (월) 18:00 – 24:00</strong>
+        <p>밤타임 · 6시간 단독 대관</p>
+      </article>
+      <article class="card info">
+        <div class="info__top">
+          <span class="info__ico"><svg viewBox="0 0 24 24"><path d="M3 20V9l9-4 9 4v11"/><path d="M9 20v-6h6v6"/></svg></span>
+          장소
+        </div>
+        <strong>글램공간 논현점</strong>
+        <p>루프탑 바베큐 강남파티룸 · 세영빌딩 5층</p>
+        <button class="link" data-goto="way">오시는 길 보기 →</button>
+      </article>
+      <article class="card info">
+        <div class="info__top">
+          <span class="info__ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.3"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 14.6c2.6.3 4.5 2.2 4.5 5"/></svg></span>
+          인원
+        </div>
+        <strong>6명</strong>
+        <p>인원이 바뀌면 12/20(일) 18:00까지 알려주세요</p>
+      </article>
+      <article class="card info">
+        <div class="info__top">
+          <span class="info__ico"><svg viewBox="0 0 24 24"><path d="M4 17V7h10l6 4v6"/><path d="M4 17h16"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></svg></span>
+          주차
+        </div>
+        <strong>건물 주차는 평일 저녁 불가</strong>
+        <p>도보 1분 주차장 안내는 주차 탭에</p>
+        <button class="link" data-goto="park">주차 안내 보기 →</button>
+      </article>
+    </div>
+
+    <div class="sec-h"><h2>당일 흐름</h2><span>18:00 start</span></div>
+    <article class="card day">
+      <ul class="tl">
+        <li>
+          <time>17:30</time>
+          <div class="ev"><b>짐 먼저 맡기기</b><small>입실 30분 전부터 5층 문 앞에 보관할 수 있어요. 분실·파손 책임은 어려우니 귀중품은 들고 다니세요.</small></div>
+        </li>
+        <li>
+          <time>18:00</time>
+          <div class="ev ev--star"><b>파티 시작</b><small>5층 루프탑에서 불판 올리고 과메기 굽습니다. 마트에서 미리 장 봐 두면 좋아요.</small></div>
+        </li>
+        <li>
+          <time>24:00</time>
+          <div class="ev"><b>종료</b><small>밤타임은 자정까지입니다. 막차·택시 시간은 각자 미리 확인해 두세요.</small></div>
+        </li>
+      </ul>
+      <p class="tl__note">그 사이 순서는 그날 분위기대로. 불판은 하나씩 번갈아 쓰면 됩니다.</p>
+    </article>
+
+    <div class="sec-h"><h2>오늘의 날씨</h2><span>루프탑이라 밤엔 춥습니다</span></div>
+    <article class="card wx">
+      <div class="wx__head">
+        <div class="wx__kick"><svg viewBox="0 0 24 24"><path d="M6 15a4 4 0 1 1 1.2-7.8A5 5 0 0 1 17 9a3.5 3.5 0 0 1-.4 7H6z"/></svg>12/21 저녁 예보 · 서울 논현동</div>
+      </div>
+      <div class="wx__row">
+        <div class="wx__t"><b>2°</b><span>18시</span></div>
+        <div class="wx__t"><b>1°</b><span>21시</span></div>
+        <div class="wx__d">구름 조금 · 저녁 강수 확률 <b>0%</b><br>겨울 루프탑이니 <b>따뜻한 겉옷</b> 챙겨 오세요.</div>
+      </div>
+      <p class="wx__src">2026-12-17 오후 확인, 애플 날씨 예보 · <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener">&#xF8FF; Weather</a></p>
+    </article>
+
+    <div class="sec-h"><h2>챙길 것</h2><span>5가지 + 먹거리</span></div>
+    <article class="card place">
+      <p>현장에 버너와 집게·가위·과도·종이컵은 있습니다. <b>부탄가스, 일회용냄비, 접시, 수저, 물티슈</b>는 따로 챙겨 주세요. 과메기와 안주·술도 각자 조금씩.</p>
+      <div class="place__links">
+        <button class="btn btn--primary" data-goto="check">준비물 체크리스트 열기</button>
+        <button class="btn" data-goto="shop">장보기 보기</button>
+      </div>
+    </article>
+
+    <div class="callout">
+      <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M12 3 3 20h18L12 3z"/><path d="M12 9v5M12 17h.01"/></svg></span>
+      <div>
+        <b>못 오게 되면 미리 알려주세요</b>
+        <p>인원 변동은 이용 24시간 전, 즉 <b>12/20(일) 18:00</b>까지 파티룸에 전달해야 합니다. 늦으면 조정이 어려워요.</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span>
+      <div>
+        <b>이 링크는 받은 분께만</b>
+        <p>검색에는 노출되지 않게 해 두었습니다. 카카오톡으로 그대로 전달하셔도 됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── 오시는 길 ───────── -->
+  <section class="panel" id="panel-way" role="tabpanel" aria-labelledby="tab-way" hidden>
+    <article class="card place">
+      <div class="place__top">
+        <div>
+          <span class="kind">주소</span>
+          <h3>서울 서초구 신반포로47길 9-15</h3>
+        </div>
+        <span class="badge b-walk">논현역 도보 6분</span>
+      </div>
+      <p>세영빌딩(구. 영창빌딩) <b>5층</b> · 1층 검은색 간판 <b>‘박경자식당’</b> 왼쪽 주차장 안쪽 출입구로 들어옵니다.</p>
+      <div class="place__links">
+        <button class="btn btn--primary" id="copyAddrTop">
+          <svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+          주소 복사
+        </button>
+        <a class="btn" href="https://map.naver.com/p/search/%EC%84%9C%EC%B4%88%EA%B5%AC%20%EC%8B%A0%EB%B0%98%ED%8F%AC%EB%A1%9C47%EA%B8%B8%209-15" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          네이버 지도
+        </a>
+        <a class="btn" href="https://m.blog.naver.com/glam_space/223882427164" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M5 4h9l5 5v11H5z"/><path d="M14 4v5h5M8 13h8M8 16h5"/></svg>
+          도보 길안내(사진)
+        </a>
+        <a class="btn" href="tel:050713940646">
+          <svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 12l5 2v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4 5.2 2 2 0 0 1 6 3z"/></svg>
+          0507-1394-0646
+        </a>
+      </div>
+    </article>
+
+    <div class="callout">
+      <span class="callout__ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5l3 2"/></svg></span>
+      <div>
+        <b>짐 보관은 17:30부터</b>
+        <p>입실 30분 전부터 5층 파티룸 문 앞에 맡길 수 있습니다. 분실·파손에 대한 책임은 어려우니 귀중품은 챙겨 주세요.</p>
+      </div>
+    </div>
+
+    <div class="sec-h"><h2>지하철로 오실 때</h2><span>7호선 · 신분당선</span></div>
+    <article class="card day">
+      <ol class="steps">
+        <li><div><b>논현역 7번 출구로 올라옵니다</b><small>7호선 · 신분당선 논현역</small></div></li>
+        <li><div><b>강남대로를 따라 논현역 교차로를 건너 신반포로 방향으로 걷습니다</b><small>출구에서 파티룸까지 약 300m, 도보 6분</small></div></li>
+        <li><div><b>구두 수선 부스가 보이면 오른쪽을 보세요</b><small>유리 온실 같은 커피숍 위로 파티룸이 보입니다. 옆의 보라색 외벽 건물(집메달 부동산)을 끼고 첫 번째 골목으로 들어갑니다.</small></div></li>
+        <li><div><b>검은색 간판 ‘박경자식당’ 왼쪽 주차장 안쪽 출입구</b><small>들어가서 5층으로 올라오시면 됩니다.</small></div></li>
+      </ol>
+      <p class="tl__note">지도 앱에는 건물 이름이 <b>‘영창빌딩’</b>으로 나올 수 있어요. 지금 이름은 <b>세영빌딩</b>입니다. 보라색 부동산 바로 옆 건물이에요.</p>
+    </article>
+
+    <div class="callout">
+      <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M4 17V7h10l6 4v6"/><path d="M4 17h16"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></svg></span>
+      <div>
+        <b>차로 오시면 건물 주차는 안 됩니다</b>
+        <p>평일 저녁은 건물 주차가 불가해요. 도보 1분 주차장과 요금은 <b>주차</b> 탭에 정리해 두었습니다.</p>
+      </div>
+    </div>
+
+    <article class="card place">
+      <span class="kind">파티룸 문의</span>
+      <h3>글램공간 논현점</h3>
+      <p>길을 잃었거나 출입구가 헷갈리면 파티룸으로 바로 전화하세요.</p>
+      <div class="place__links">
+        <a class="btn btn--primary" href="tel:050713940646">
+          <svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 5 5L15 12l5 2v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4 5.2 2 2 0 0 1 6 3z"/></svg>
+          0507-1394-0646
+        </a>
+      </div>
+    </article>
+  </section>
+
+  <!-- ───────── 준비물 ───────── -->
+  <section class="panel" id="panel-check" role="tabpanel" aria-labelledby="tab-check" hidden>
+    <p class="note" style="margin-top:0">
+      체크한 내용은 <b>이 폰에만</b> 저장됩니다. 친구에게는 공유되지 않으니 각자 폰에서 체크하세요.
+    </p>
+
+    <article class="card progress">
+      <div class="progress__row"><b>챙길 것</b><span id="progText">0 / 8</span></div>
+      <div class="bar"><i id="progBar"></i></div>
+    </article>
+
+    <div class="grouphead"><h3>꼭 챙길 것</h3><span id="count-essential">0 / 5</span></div>
+    <ul class="check" id="check-essential"></ul>
+
+    <div class="grouphead"><h3>먹거리 · 술</h3><span id="count-food">0 / 3</span></div>
+    <ul class="check" id="check-food"></ul>
+
+    <button class="reset" id="resetBtn">체크 모두 지우기</button>
+
+    <div class="sec-h"><h2>현장에 있는 것</h2><span>파티룸 비치</span></div>
+    <article class="card supplies">
+      <span class="sup">버너</span>
+      <span class="sup">식가위</span>
+      <span class="sup">집게</span>
+      <span class="sup">과도</span>
+      <span class="sup">종이컵</span>
+      <span class="sup">전기포트</span>
+      <span class="sup">전자레인지</span>
+      <span class="sup">냉장고</span>
+      <span class="sup">냉·온 정수기</span>
+    </article>
+
+    <div class="callout" style="margin-top:14px">
+      <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M3 6h18l-2 13H5L3 6z"/><path d="M8 6V4h8v2"/></svg></span>
+      <div>
+        <b>무겁게 들고 오지 마세요</b>
+        <p>도보 1분 즐거운마트에서 <b>2만 원 이상</b> 사면 파티룸 문 앞까지 배송해 줍니다. 일회용품·술·식재료를 한 번에 사기 좋아요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── 장보기 ───────── -->
+  <section class="panel" id="panel-shop" role="tabpanel" aria-labelledby="tab-shop" hidden>
+    <div class="callout" style="margin-top:0">
+      <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M3 6h18l-2 13H5L3 6z"/><path d="M8 6V4h8v2"/></svg></span>
+      <div>
+        <b>2만 원 이상 사면 문 앞까지 배송</b>
+        <p>즐거운마트 잠원점에서 술·고기·식재료·일회용품을 사고 <b>2만 원</b>을 넘기면 파티룸 문 앞으로 보내 줍니다. 먼저 장 보고 가볍게 오세요.</p>
+      </div>
+    </div>
+
+    <div class="places">
+      <article class="card place">
+        <div class="place__top">
+          <div>
+            <span class="kind">마트</span>
+            <h3>즐거운마트 잠원점</h3>
+          </div>
+          <span class="badge b-ship">문 앞 배송</span>
+        </div>
+        <p><b>도보 1분</b> · 매일 09:00 – 23:00<br>술, 고기, 식재료, 일회용품까지 한 번에</p>
+        <p>2만 원 이상 구매 시 파티룸 문 앞 배송 · ☎ 02-517-7873</p>
+        <div class="place__links">
+          <a class="btn btn--primary" href="https://naver.me/xM8Khpde" target="_blank" rel="noopener">지도에서 보기</a>
+        </div>
+      </article>
+
+      <article class="card place">
+        <div class="place__top">
+          <div>
+            <span class="kind">와인</span>
+            <h3>앤드류와인샵</h3>
+          </div>
+          <span class="badge b-walk">도보 5분</span>
+        </div>
+        <p>월–토 11:30 – 22:00 · <b>일요일 휴무</b><br>와인 한 병 곁들이고 싶을 때</p>
+        <div class="place__links">
+          <a class="btn" href="https://naver.me/x8livfQw" target="_blank" rel="noopener">지도에서 보기</a>
+        </div>
+      </article>
+
+      <article class="card place">
+        <div class="place__top">
+          <div>
+            <span class="kind">편의점</span>
+            <h3>GS25 논현최강점</h3>
+          </div>
+          <span class="badge b-walk">도보 1분</span>
+        </div>
+        <p>얼음, 종이컵, 안주거리처럼 빠진 것 채우기 좋아요.</p>
+        <div class="place__links">
+          <a class="btn" href="https://naver.me/xaPfjk5w" target="_blank" rel="noopener">지도에서 보기</a>
+        </div>
+      </article>
+
+      <article class="card place">
+        <div class="place__top">
+          <div>
+            <span class="kind">편의점</span>
+            <h3>GS25 뉴잠원하나점</h3>
+          </div>
+          <span class="badge b-walk">도보 1분</span>
+        </div>
+        <p>파티룸 가는 길에 들르는 편의점. 술과 얼음 보충용.</p>
+        <div class="place__links">
+          <a class="btn" href="https://naver.me/FoEk31VP" target="_blank" rel="noopener">지도에서 보기</a>
+        </div>
+      </article>
+    </div>
+
+    <p class="note">영업시간은 2026-12-17에 확인한 값입니다. 당일 한 번 더 확인하시고, 일요일에 오신다면 앤드류와인샵은 쉬는 날이에요.</p>
+  </section>
+
+  <!-- ───────── 주차 ───────── -->
+  <section class="panel" id="panel-park" role="tabpanel" aria-labelledby="tab-park" hidden>
+    <div class="callout" style="margin-top:0">
+      <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M12 3 3 20h18L12 3z"/><path d="M12 9v5M12 17h.01"/></svg></span>
+      <div>
+        <b>건물 주차는 평일 저녁 불가</b>
+        <p>파티룸 건물 1층 주차는 낮타임만 가능합니다. 월요일 저녁에는 도보 1분 유료 주차장을 이용해 주세요.</p>
+      </div>
+    </div>
+
+    <div class="sec-h"><h2>추천 주차장</h2><span>도보 1분 · 비기계식</span></div>
+    <article class="card place">
+      <div class="place__top">
+        <div>
+          <span class="kind">추천</span>
+          <h3>나이스파크 은정빌딩 주차장</h3>
+        </div>
+        <span class="badge b-park">SUV · 전기차 OK</span>
+      </div>
+      <p>기계식이 아닌 <b>비기계식 24면</b>이라 큰 차도 편하게 넣을 수 있습니다. 24시간 운영, 카드 결제.</p>
+      <dl class="facts">
+        <dt>주소</dt><dd>서울 서초구 신반포로45길 9-26</dd>
+        <dt>현장 요금</dt><dd>1시간 <b>7,000원</b> · 30분 3,500원</dd>
+        <dt>심야권</dt><dd>18:00 – 익일 07:00 <b>약 19,000원</b></dd>
+      </dl>
+      <div class="place__links">
+        <a class="btn btn--primary" href="https://app.modu.kr/p/266658" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+          모두의주차장 심야권
+        </a>
+      </div>
+      <p style="margin-top:6px"><b>심야권은 입차 전에 미리 사야 적용됩니다.</b> 도착 전에 앱에서 결제해 두세요.</p>
+    </article>
+
+    <div class="sec-h"><h2>그 밖의 주차장</h2><span>가까운 순</span></div>
+    <div class="places">
+      <article class="card place">
+        <div class="place__top"><div><span class="kind">24시간</span><h3>논현 민영 주차장</h3></div><span class="badge b-walk">도보 1분</span></div>
+        <p>60분 <b>7,200원</b> · 30분 3,600원</p>
+      </article>
+      <article class="card place">
+        <div class="place__top"><div><span class="kind">24시간</span><h3>페이토 유료 민영 주차장</h3></div><span class="badge b-walk">도보 2분</span></div>
+        <p>60분 <b>6,000원</b> · 10분마다 1,000원</p>
+      </article>
+      <article class="card place">
+        <div class="place__top"><div><span class="kind">24시간</span><h3>화이트팜 지하 주차장</h3></div><span class="badge b-walk">도보 10분</span></div>
+        <p>60분 6,000원 · 당일권 <b>20,000원</b><br>지하 주차장만 이용 가능</p>
+      </article>
+      <article class="card place">
+        <div class="place__top"><div><span class="kind">참고</span><h3>글램공간 주차 안내</h3></div><span class="badge b-walk">블로그</span></div>
+        <p>파티룸이 정리한 인근 주차장 목록과 지도 링크입니다.</p>
+        <div class="place__links">
+          <a class="btn" href="https://m.blog.naver.com/glam_space/223882377980" target="_blank" rel="noopener">주차 안내 보기</a>
+        </div>
+      </article>
+    </div>
+
+    <p class="note">요금은 2026-12-17 조회 기준이고 현장 안내가 우선합니다. 술을 드실 거라면 <b>논현역 7번 출구 도보 6분</b>이 가장 편해요 — 차는 두고 오시는 쪽을 권합니다.</p>
+  </section>
+
+  <footer>
+    <p><b>2026 과메기 파티</b> · 12.21 MON · 글램공간 논현점 루프탑 바베큐</p>
+    <p>문의 <a href="tel:050713940646">0507-1394-0646</a> · 이 페이지는 링크를 받은 분께만 공유해 주세요.</p>
+  </footer>
+</main>
+
+<nav class="tabbar" role="tablist" aria-label="화면 전환">
+  <button id="tab-home" role="tab" data-tab="home" aria-selected="true" aria-controls="panel-home">
+    <svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M6 10v10h12V10"/></svg>
+    홈
+  </button>
+  <button id="tab-way" role="tab" data-tab="way" aria-selected="false" aria-controls="panel-way">
+    <svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+    오시는 길
+  </button>
+  <button id="tab-check" role="tab" data-tab="check" aria-selected="false" aria-controls="panel-check">
+    <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/><path d="M7 5v2M12 11v2M9 17v2"/></svg>
+    준비물
+  </button>
+  <button id="tab-shop" role="tab" data-tab="shop" aria-selected="false" aria-controls="panel-shop">
+    <svg viewBox="0 0 24 24"><path d="M4 6h16l-1.5 13h-13L4 6z"/><path d="M9 6V4h6v2"/></svg>
+    장보기
+  </button>
+  <button id="tab-park" role="tab" data-tab="park" aria-selected="false" aria-controls="panel-park">
+    <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M10 16V8h3a2.5 2.5 0 0 1 0 5h-3"/></svg>
+    주차
+  </button>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="sheet" id="shareSheet" hidden>
+  <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet__head">
+      <div>
+        <span class="sheet__kick">share</span>
+        <h3 id="sheetTitle">친구에게 공유하기</h3>
+        <span class="sheet__sub">카카오톡에 붙여넣으면 미리보기가 뜹니다.</span>
+      </div>
+      <button class="sheet__x" id="sheetX" aria-label="닫기">✕</button>
+    </div>
+    <div class="sheet__acts">
+      <button class="sharebtn" id="copyLink">
+        <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+        <span class="sharebtn__tx">링크 복사<small>이 안내 페이지 주소를 복사합니다</small></span>
+      </button>
+      <button class="sharebtn" id="copyAddr">
+        <svg viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <span class="sharebtn__tx">주소 복사<small>서울 서초구 신반포로47길 9-15 세영빌딩 5층</small></span>
+      </button>
+      <button class="sharebtn" id="nativeShare" hidden>
+        <svg viewBox="0 0 24 24"><path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>
+        <span class="sharebtn__tx">다른 앱으로 공유<small>메시지·메일 등 원하는 앱으로</small></span>
+      </button>
+    </div>
+    <div class="urlbox"><b>PAGE</b><span id="pageUrl"></span></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var ADDRESS = "서울 서초구 신반포로47길 9-15 세영빌딩 5층";
+  var PAGE_URL = "https://junemoe-jeong.github.io/gwamegi-party-2026/";
+
+  /* ── theme ── */
+  var root = document.documentElement;
+  var THEME_KEY = "gwamegi2026:theme";
+  function applyTheme(t){
+    root.setAttribute("data-theme", t);
+    try { localStorage.setItem(THEME_KEY, t); } catch(e){}
+  }
+  var savedTheme = null;
+  try { savedTheme = localStorage.getItem(THEME_KEY); } catch(e){}
+  applyTheme(savedTheme || (window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"));
+  document.getElementById("themeBtn").addEventListener("click", function(){
+    applyTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+  });
+
+  /* ── toast ── */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("on"); }, 2000);
+  }
+
+  /* ── copy helper ── */
+  function copyText(txt, okMsg){
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = txt;
+      ta.setAttribute("readonly","");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch(e){}
+      document.body.removeChild(ta);
+      toast(ok ? okMsg : "길게 눌러 복사해 주세요");
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){ toast(okMsg); }, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  /* 페이지 주소 (해시 제외) */
+  function pageUrl(){
+    if (location.protocol === "http:" || location.protocol === "https:"){
+      return location.origin + location.pathname;
+    }
+    return PAGE_URL;
+  }
+
+  /* ── share sheet ── */
+  var sheet = document.getElementById("shareSheet");
+  var pageUrlEl = document.getElementById("pageUrl");
+  pageUrlEl.textContent = pageUrl();
+  function openSheet(){
+    sheet.hidden = false;
+    document.body.classList.add("sheet-open");
+  }
+  function closeSheet(){
+    sheet.hidden = true;
+    document.body.classList.remove("sheet-open");
+  }
+  document.getElementById("shareBtn").addEventListener("click", openSheet);
+  document.getElementById("sheetX").addEventListener("click", closeSheet);
+  sheet.addEventListener("click", function(e){ if (e.target === sheet) closeSheet(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeSheet(); });
+
+  document.getElementById("copyLink").addEventListener("click", function(){
+    copyText(pageUrl(), "링크를 복사했어요");
+  });
+  document.getElementById("copyAddr").addEventListener("click", function(){
+    copyText(ADDRESS, "주소를 복사했어요");
+  });
+  var addrTop = document.getElementById("copyAddrTop");
+  if (addrTop){
+    addrTop.addEventListener("click", function(){ copyText(ADDRESS, "주소를 복사했어요"); });
+  }
+  var nativeBtn = document.getElementById("nativeShare");
+  if (navigator.share){
+    nativeBtn.hidden = false;
+    nativeBtn.addEventListener("click", function(){
+      navigator.share({
+        title: "과메기 파티 · 12.21(월) 18:00",
+        text: "12월 21일 월요일 밤 6시, 글램공간 논현점 루프탑에서 과메기 파티! 오시는 길과 준비물은 여기 있어요.",
+        url: pageUrl()
+      }).catch(function(){});
+    });
+  }
+
+  /* ── countdown ── */
+  var TARGET = new Date("2026-12-21T18:00:00+09:00");
+  var END = new Date("2026-12-22T00:00:00+09:00");
+  function tick(){
+    var now = new Date();
+    var numEl = document.getElementById("cdNum");
+    var titleEl = document.getElementById("cdTitle");
+    var subEl = document.getElementById("cdSub");
+    if (now >= END){
+      numEl.textContent = "END";
+      numEl.style.fontSize = "20px";
+      titleEl.textContent = "파티는 즐겁게 끝났습니다";
+      subEl.textContent = "사진은 각자 나눠 주세요 :)";
+      return;
+    }
+    if (now >= TARGET){
+      numEl.textContent = "NOW";
+      numEl.style.fontSize = "20px";
+      titleEl.textContent = "지금 파티 중";
+      subEl.textContent = "5층 루프탑 · 24:00까지";
+      return;
+    }
+    var day = 86400000;
+    var left = TARGET - now;
+    var d = Math.floor(left / day);
+    var h = Math.floor((left % day) / 3600000);
+    var m = Math.floor((left % 3600000) / 60000);
+    if (d >= 1){
+      numEl.textContent = "D-" + d;
+      titleEl.textContent = "파티까지 " + d + "일";
+      subEl.textContent = d === 1 ? "내일 저녁 6시 · 논현역 7번 출구에서 도보 6분"
+                                  : d + "일 뒤 저녁 6시 · 논현역 7번 출구에서 도보 6분";
+    } else {
+      numEl.textContent = h + ":" + (m < 10 ? "0" + m : m);
+      titleEl.textContent = "오늘 저녁 6시에 만나요";
+      subEl.textContent = "5층 루프탑 · 17:30부터 짐 보관 가능";
+    }
+  }
+  tick();
+  setInterval(tick, 30000);
+
+  /* ── tabs ── */
+  var TABS = ["home","way","check","shop","park"];
+  function showTab(name, push){
+    if (TABS.indexOf(name) < 0) name = "home";
+    TABS.forEach(function(t){
+      document.getElementById("tab-" + t).setAttribute("aria-selected", t === name ? "true" : "false");
+      document.getElementById("panel-" + t).hidden = (t !== name);
+    });
+    if (push && history.replaceState) history.replaceState(null, "", "#" + name);
+    if (push) window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  TABS.forEach(function(t){
+    document.getElementById("tab-" + t).addEventListener("click", function(){ showTab(t, true); });
+  });
+  document.addEventListener("click", function(e){
+    var go = e.target.closest ? e.target.closest("[data-goto]") : null;
+    if (!go) return;
+    e.preventDefault();
+    showTab(go.getAttribute("data-goto"), true);
+  });
+
+  /* ── checklist ── */
+  var CHECK_KEY = "gwamegi2026:checklist:v1";
+  var GROUPS = [
+    { id:"essential", items:[
+      { id:"gas", t:"부탄가스", d:"버너는 현장에 있지만 가스는 없어요. 2~3개면 넉넉합니다." },
+      { id:"pot", t:"일회용냄비", d:"라면·찌개 끓일 용도로 2~3개." },
+      { id:"plate", t:"접시", d:"종이접시 넉넉히 — 과메기·고기 담을 그릇." },
+      { id:"cutlery", t:"수저", d:"일회용 수저·젓가락." },
+      { id:"wipe", t:"물티슈", d:"손 닦기와 불판 정리용." }
+    ]},
+    { id:"food", items:[
+      { id:"gwamegi", t:"과메기", d:"손질·해동은 구입처 안내대로 준비해 오면 편해요." },
+      { id:"anju", t:"안주", d:"김·쌈·마늘·쪽파처럼 가볍게 집어 먹을 것." },
+      { id:"drink", t:"주류", d:"마실 만큼만. 남으면 각자 가져가요." }
+    ]}
+  ];
+  var ALL_ITEMS = [];
+  GROUPS.forEach(function(g){ g.items.forEach(function(it){ ALL_ITEMS.push(it); }); });
+
+  var state = {};
+  try {
+    var raw = localStorage.getItem(CHECK_KEY);
+    if (raw) JSON.parse(raw).forEach(function(id){ state[id] = true; });
+  } catch(e){}
+
+  function esc(s){
+    return String(s).replace(/[&<>"]/g, function(c){
+      return ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" })[c];
+    });
+  }
+  function itemHtml(it){
+    return '<li><label for="ck-' + it.id + '">' +
+      '<input type="checkbox" id="ck-' + it.id + '" data-id="' + it.id + '"' + (state[it.id] ? " checked" : "") + '>' +
+      '<span class="box"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>' +
+      '<span class="txt"><b>' + esc(it.t) + '</b><small>' + esc(it.d) + '</small></span>' +
+    '</label></li>';
+  }
+  GROUPS.forEach(function(g){
+    document.getElementById("check-" + g.id).innerHTML = g.items.map(itemHtml).join("");
+  });
+
+  function save(){
+    var ids = ALL_ITEMS.filter(function(it){ return state[it.id]; }).map(function(it){ return it.id; });
+    try { localStorage.setItem(CHECK_KEY, JSON.stringify(ids)); } catch(e){}
+    var n = ids.length, total = ALL_ITEMS.length;
+    document.getElementById("progText").textContent = n + " / " + total + (n === total ? " · 완료!" : "");
+    document.getElementById("progBar").style.width = (total ? (n / total * 100) : 0) + "%";
+    GROUPS.forEach(function(g){
+      var done = g.items.filter(function(it){ return state[it.id]; }).length;
+      document.getElementById("count-" + g.id).textContent = done + " / " + g.items.length;
+      document.getElementById("check-" + g.id).querySelectorAll("label").forEach(function(lb){
+        var inp = lb.querySelector("input");
+        lb.classList.toggle("done", !!inp.checked);
+      });
+    });
+  }
+  document.querySelectorAll(".check").forEach(function(list){
+    list.addEventListener("change", function(e){
+      var inp = e.target;
+      if (inp && inp.type === "checkbox"){
+        state[inp.dataset.id] = inp.checked;
+        save();
+        if (ALL_ITEMS.every(function(it){ return state[it.id]; })) toast("준비물 준비 끝!");
+      }
+    });
+  });
+  document.getElementById("resetBtn").addEventListener("click", function(){
+    state = {};
+    document.querySelectorAll(".check input").forEach(function(i){ i.checked = false; });
+    save();
+    toast("체크를 지웠어요");
+  });
+  save();
+
+  /* ── boot ── */
+  var initial = (location.hash || "").replace("#","");
+  showTab(initial, false);
+  window.addEventListener("hashchange", function(){
+    showTab((location.hash || "").replace("#",""), false);
+  });
+})();
+</script>
+</body>
+</html>
