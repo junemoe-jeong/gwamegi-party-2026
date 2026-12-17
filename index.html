@@ -339,6 +339,42 @@
   .role__item{font-size:13px;line-height:1.5;color:var(--text);font-weight:660}
   .role__item small{display:block;margin-top:3px;font-size:12.2px;font-weight:400;color:var(--muted);line-height:1.5}
 
+  /* ── 더 가져올 것 ── */
+  .bring{padding:15px 16px 15px;display:flex;flex-direction:column;gap:10px}
+  .bring__chips{display:flex;flex-wrap:wrap;gap:6px}
+  .who{
+    font-size:12px;font-weight:700;letter-spacing:-.01em;padding:6px 11px;border-radius:999px;
+    border:1px solid var(--line);background:var(--card-2);color:var(--muted);line-height:1.3;
+    transition:background .18s ease,color .18s ease,border-color .18s ease;
+  }
+  .who:active{transform:scale(.97)}
+  .who[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:780}
+  .bring__row{display:grid;gap:8px;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+  .bring input[type="text"]{
+    width:100%;min-width:0;padding:10px 12px;border-radius:12px;border:1px solid var(--line);
+    background:var(--card-2);color:var(--text);font:inherit;font-size:13.5px;line-height:1.4;
+  }
+  .bring input[type="text"]::placeholder{color:var(--muted);opacity:.75}
+  .bring input[type="text"]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+  .bring__list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+  .bring__list li{
+    display:flex;align-items:center;gap:10px;padding:9px 11px;border-radius:12px;
+    background:var(--card-2);border:1px solid var(--line);font-size:13.2px;line-height:1.45;
+  }
+  .bring__list li b{flex:0 0 auto;font-size:12.6px;font-weight:760;color:var(--accent);letter-spacing:-.015em}
+  .bring__list li span{flex:1;min-width:0}
+  .bring__empty{color:var(--muted);font-size:12.6px;justify-content:center;border-style:dashed !important;background:none !important}
+  .bring__del{
+    flex:0 0 auto;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+    border:1px solid var(--line);background:var(--card);color:var(--muted);padding:0;
+  }
+  .bring__del:hover{color:var(--accent);border-color:var(--accent)}
+  .bring__del svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round}
+  .bring__hint{margin:0;font-size:12.2px;color:var(--muted);line-height:1.55}
+  @media (max-width:560px){
+    .bring__row{grid-template-columns:1fr}
+  }
+
   /* ── supply chips ── */
   .supplies{display:flex;flex-wrap:wrap;gap:7px;padding:15px 16px}
   .sup{
@@ -552,7 +588,6 @@
           인원
         </div>
         <strong>세 부부 · 6명</strong>
-        <p>인원이 바뀌면 12/20(일) 18:00까지 알려주세요</p>
       </article>
       <article class="card info">
         <div class="info__top">
@@ -572,7 +607,6 @@
         <li><span class="people__n">02</span><b>장슬기 · 조익신</b><small>부부</small></li>
         <li><span class="people__n">03</span><b>강기정 · 최유리</b><small>부부</small></li>
       </ul>
-      <p class="people__note">세 부부 여섯 명이 함께합니다. 인원이 바뀌면 <b>12/20(일) 18:00</b>까지 알려주세요.</p>
     </article>
 
     <div class="sec-h" id="gal"><h2>공간 미리보기</h2><span>실제 사진 · 눌러서 크게</span></div>
@@ -730,20 +764,12 @@
         </div>
       </div>
       <p>현장에 숯그릴·참숯·불판·석쇠·집게·식가위·토치·<b>호일</b>·종이컵·와인잔 10개·오프너까지 있습니다. 무거운 건 들고 오지 말고 <b>일회용품·기본 주류는 당일 마트에서, 추가 주류와 겉옷·핫팩은 각자</b> 챙기면 됩니다.</p>
-      <p style="margin-top:10px;font-size:12.8px;color:var(--muted);line-height:1.6">강기정 · 최유리 부부는 따로 정해진 품목 없이, 당일 마트 장보기나 취향껏 추가 주류를 함께 챙기면 됩니다.</p>
       <div class="place__links">
         <button class="btn btn--primary" data-goto="check">준비물 체크리스트 열기</button>
+        <button class="btn" data-goto="check" data-scroll="bringSec">더 가져올 것 적기</button>
         <button class="btn" data-goto="shop">장보기 보기</button>
       </div>
     </article>
-
-    <div class="callout">
-      <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M12 3 3 20h18L12 3z"/><path d="M12 9v5M12 17h.01"/></svg></span>
-      <div>
-        <b>못 오게 되면 미리 알려주세요</b>
-        <p>인원 변동은 이용 24시간 전, 즉 <b>12/20(일) 18:00</b>까지 파티룸에 전달해야 합니다. 늦으면 조정이 어려워요.</p>
-      </div>
-    </div>
 
     <div class="callout">
       <span class="callout__ico"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span>
@@ -856,7 +882,29 @@
         <div class="role__item">마시고 싶은 술은 각자 취향껏<small>와인·위스키·특정 맥주 등. 도보 5분 앤드류와인샵(월–토 11:30–22:00)에서 사 와도 됩니다. 현장에 와인잔 10개와 오프너가 있어요.</small></div>
       </div>
     </div>
-    <p class="note" style="margin-top:12px">강기정 · 최유리 부부는 따로 정해진 품목 없이, 당일 마트 장보기나 취향껏 추가 주류를 함께 챙기면 됩니다.</p>
+
+    <div class="grouphead" id="bringSec" style="scroll-margin-top:12px"><h3>더 가져올 것</h3><span id="bringCount">0개</span></div>
+    <article class="card bring">
+      <div class="bring__chips" id="bringWhoChips">
+        <button type="button" class="who" data-who="정준모·김시현" aria-pressed="false">정준모·김시현</button>
+        <button type="button" class="who" data-who="장슬기·조익신" aria-pressed="false">장슬기·조익신</button>
+        <button type="button" class="who" data-who="강기정·최유리" aria-pressed="false">강기정·최유리</button>
+        <button type="button" class="who" data-who="" aria-pressed="false">직접 입력</button>
+      </div>
+      <div class="bring__row">
+        <input type="text" id="bringWho" placeholder="누가 (예: 정준모·김시현)" maxlength="40" autocomplete="off" enterkeyhint="next">
+        <input type="text" id="bringWhat" placeholder="무엇을 (예: 와인 1병, 디저트, 얼음)" maxlength="120" autocomplete="off" enterkeyhint="done">
+      </div>
+      <button class="btn btn--primary btn--block" id="bringAdd" type="button" style="margin-top:8px">+ 추가</button>
+      <ul class="bring__list" id="bringList"></ul>
+      <p class="bring__hint">이 기기에 저장되며, 링크를 복사해 보내면 다른 분 화면에도 같이 보여요.</p>
+      <div class="place__links">
+        <button class="btn" id="bringCopy" type="button">
+          <svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+          목록 포함 링크 복사
+        </button>
+      </div>
+    </article>
 
     <article class="card progress" style="margin-top:18px">
       <div class="progress__row"><b>준비물 체크</b><span id="progText">0 / 7</span></div>
@@ -1416,6 +1464,135 @@
     toast("체크를 지웠어요");
   });
   save();
+
+  /* ── 더 가져올 것 (누가 무엇을) ── */
+  var BRING_KEY = "gwamegi2026:bring:v1";
+  var BRING_MAX = 30;
+  var bring = [];
+  try {
+    var braw = localStorage.getItem(BRING_KEY);
+    var bparsed = braw ? JSON.parse(braw) : null;
+    if (Array.isArray(bparsed)){
+      bring = bparsed.filter(function(x){ return x && x.what; }).map(function(x){
+        return { who:String(x.who || "").slice(0, 40), what:String(x.what || "").slice(0, 120) };
+      });
+    }
+  } catch(e){}
+
+  var bringWhoInput = document.getElementById("bringWho");
+  var bringWhatInput = document.getElementById("bringWhat");
+  var bringListEl = document.getElementById("bringList");
+  var bringCountEl = document.getElementById("bringCount");
+  var bringChips = document.querySelectorAll("#bringWhoChips .who");
+
+  function bringSave(){
+    try { localStorage.setItem(BRING_KEY, JSON.stringify(bring)); } catch(e){}
+  }
+  function bringPaint(){
+    if (!bring.length){
+      bringListEl.innerHTML = '<li class="bring__empty">아직 없어요. 누가 무엇을 더 챙길지 적어 보세요.</li>';
+    } else {
+      bringListEl.innerHTML = bring.map(function(it, i){
+        return '<li><b>' + esc(it.who || "이름 미정") + '</b><span>' + esc(it.what) + '</span>' +
+          '<button type="button" class="bring__del" data-del="' + i + '" aria-label="삭제">' +
+          '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></li>';
+      }).join("");
+    }
+    if (bringCountEl) bringCountEl.textContent = bring.length + "개";
+  }
+  function bringSyncChips(){
+    bringChips.forEach(function(b){
+      b.setAttribute("aria-pressed", b.getAttribute("data-who") === bringWhoInput.value ? "true" : "false");
+    });
+  }
+  function bringAdd(){
+    var who = bringWhoInput.value.replace(/\s+/g, " ").trim().slice(0, 40);
+    var what = bringWhatInput.value.replace(/\s+/g, " ").trim().slice(0, 120);
+    if (!what){ toast("무엇을 가져올지 적어 주세요"); bringWhatInput.focus(); return; }
+    if (bring.length >= BRING_MAX){ toast("항목은 " + BRING_MAX + "개까지 넣을 수 있어요"); return; }
+    var dup = bring.some(function(it){ return it.who === who && it.what === what; });
+    if (dup){ toast("이미 있는 항목이에요"); return; }
+    bring.push({ who:who, what:what });
+    bringSave();
+    bringPaint();
+    bringWhatInput.value = "";
+    bringWhatInput.focus();
+    toast("추가했어요");
+  }
+  bringChips.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      bringWhoInput.value = btn.getAttribute("data-who") || "";
+      bringSyncChips();
+      bringWhoInput.focus();
+    });
+  });
+  bringWhoInput.addEventListener("input", bringSyncChips);
+  bringWhoInput.addEventListener("keydown", function(e){
+    if (e.key === "Enter"){ e.preventDefault(); bringWhatInput.focus(); }
+  });
+  bringWhatInput.addEventListener("keydown", function(e){
+    if (e.key === "Enter"){ e.preventDefault(); bringAdd(); }
+  });
+  document.getElementById("bringAdd").addEventListener("click", bringAdd);
+  bringListEl.addEventListener("click", function(e){
+    var del = e.target.closest ? e.target.closest("[data-del]") : null;
+    if (!del) return;
+    var i = parseInt(del.getAttribute("data-del"), 10);
+    if (isNaN(i) || i < 0 || i >= bring.length) return;
+    bring.splice(i, 1);
+    bringSave();
+    bringPaint();
+    toast("지웠어요");
+  });
+
+  /* 목록을 담은 링크 */
+  function bringLink(){
+    var base = pageUrl();
+    if (!bring.length) return base;
+    var packed = bring.map(function(it){ return [it.who || "", it.what]; });
+    return base + "?bring=" + encodeURIComponent(JSON.stringify(packed));
+  }
+  document.getElementById("bringCopy").addEventListener("click", function(){
+    copyText(bringLink(), bring.length ? "목록 포함 링크를 복사했어요" : "링크를 복사했어요 — 보낼 목록이 아직 없습니다");
+  });
+
+  /* 링크로 받은 목록 읽기 (?bring=...) */
+  (function bringFromUrl(){
+    var raw = null;
+    try { raw = new URLSearchParams(location.search).get("bring"); } catch(e){ return; }
+    if (!raw) return;
+    var incoming = [];
+    try {
+      var parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)){
+        parsed.forEach(function(x){
+          var who = "", what = "";
+          if (Array.isArray(x)){ who = String(x[0] || ""); what = String(x[1] || ""); }
+          else if (x && typeof x === "object"){ who = String(x.who || ""); what = String(x.what || ""); }
+          else if (typeof x === "string"){ what = x; }
+          who = who.slice(0, 40);
+          what = what.replace(/\s+/g, " ").trim().slice(0, 120);
+          if (what) incoming.push({ who:who, what:what });
+        });
+      }
+    } catch(e){}
+    if (!incoming.length) return;
+    incoming.forEach(function(it){
+      if (bring.length >= BRING_MAX) return;
+      if (bring.some(function(b){ return b.who === it.who && b.what === it.what; })) return;
+      bring.push(it);
+    });
+    bringSave();
+    /* 링크의 목록은 이미 이 기기에 담았으니 주소창에서는 지운다 */
+    try {
+      if (history.replaceState){
+        var u = new URL(location.href);
+        u.searchParams.delete("bring");
+        history.replaceState(null, "", u.pathname + (u.search || "") + (u.hash || ""));
+      }
+    } catch(e){}
+  })();
+  bringPaint();
 
   /* ── boot ── */
   var initial = (location.hash || "").replace("#","");
