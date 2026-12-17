@@ -339,6 +339,22 @@
   .role__item{font-size:13px;line-height:1.5;color:var(--text);font-weight:660}
   .role__item small{display:block;margin-top:3px;font-size:12.2px;font-weight:400;color:var(--muted);line-height:1.5}
 
+  /* ── 술 사진 썸네일 ── */
+  .wine__han{font-size:11.6px;font-weight:600;color:var(--muted);white-space:nowrap}
+  .wine__ph{
+    position:relative;display:block;width:100%;max-width:238px;aspect-ratio:4/3;margin-top:7px;padding:0;
+    border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg-soft);
+    box-shadow:var(--shadow-sm);-webkit-tap-highlight-color:transparent;transition:transform .18s ease;
+  }
+  .wine__ph:active{transform:scale(.995)}
+  .wine__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 34%;display:block;transition:transform .4s ease}
+  .wine__ph:hover img{transform:scale(1.03)}
+  .wine__zoom{
+    position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(16,12,10,.52);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  }
+  .wine__zoom svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+
   /* ── 더 가져올 것 ── */
   .bring{padding:15px 16px 15px;display:flex;flex-direction:column;gap:10px}
   .bring__chips{display:flex;flex-wrap:wrap;gap:6px}
@@ -745,9 +761,14 @@
     <article class="card place">
       <div class="roles">
         <div class="role">
-          <div class="role__top"><b>정준모 · 김시현 부부</b><span class="role__tag">고기 · 중국술</span></div>
+          <div class="role__top"><b>정준모 · 김시현 부부</b><span class="role__tag">고기 · 수정방 8호</span></div>
           <div class="role__item">고기 &amp; 고기 반찬<small>삼겹살·목살 등 1.5~2kg, 쌈채소·마늘·버섯, 쌈장·소금·기름장</small></div>
-          <div class="role__item">중국술<small>준모 님이 직접 챙겨 오는 중국술. 잔은 현장 종이컵으로 충분해요.</small></div>
+          <div class="role__item">수정방 8호 <span class="wine__han">水井坊 臻酿八号</span><small>농향형 백주(바이주), 52도 · 500mL 두 병. 잔은 현장 종이컵으로 충분해요.</small>
+            <button class="wine__ph" data-photo="8" aria-label="수정방 8호 사진 크게 보기">
+              <img src="images/suijingfang-8.jpg" alt="수정방 8호(水井坊 臻酿八号) 농향형 백주 52도 500mL 상자 두 개" loading="lazy" width="700" height="983">
+              <span class="wine__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+            </button>
+          </div>
         </div>
         <div class="role">
           <div class="role__top"><b>장슬기 · 조익신 부부</b><span class="role__tag">과메기</span></div>
@@ -865,9 +886,14 @@
     <div class="grouphead"><h3>역할 분담</h3><span>세 부부</span></div>
     <div class="roles">
       <div class="role">
-        <div class="role__top"><b>정준모 · 김시현 부부</b><span class="role__tag">고기 · 중국술</span></div>
+        <div class="role__top"><b>정준모 · 김시현 부부</b><span class="role__tag">고기 · 수정방 8호</span></div>
         <div class="role__item">고기 &amp; 고기 반찬<small>삼겹살·목살 등 1.5~2kg, 쌈채소·마늘·버섯, 쌈장·소금·기름장</small></div>
-        <div class="role__item">중국술<small>준모 님이 직접 챙겨 오는 중국술. 잔은 현장 종이컵으로 충분해요.</small></div>
+        <div class="role__item">수정방 8호 <span class="wine__han">水井坊 臻酿八号</span><small>농향형 백주(바이주), 52도 · 500mL 두 병. 잔은 현장 종이컵으로 충분해요.</small>
+          <button class="wine__ph" data-photo="8" aria-label="수정방 8호 사진 크게 보기">
+            <img src="images/suijingfang-8.jpg" alt="수정방 8호(水井坊 臻酿八号) 농향형 백주 52도 500mL 상자 두 개" loading="lazy" width="700" height="983">
+            <span class="wine__zoom"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5M11 8v6M8 11h6"/></svg></span>
+          </button>
+        </div>
       </div>
       <div class="role">
         <div class="role__top"><b>장슬기 · 조익신 부부</b><span class="role__tag">과메기</span></div>
@@ -977,7 +1003,7 @@
       <span class="sup">물·탄산</span>
       <span class="sup">제로콜라</span>
     </article>
-    <p class="note">제로콜라는 유리 씨가 마시는 것이라 음료 칸에서 한두 병 같이 담으면 됩니다. 고기·과메기·중국술은 각자 챙겨 오고, 여기서는 일회용품과 기본 주류·음료만 사면 돼요.</p>
+    <p class="note">제로콜라는 유리 씨가 마시는 것이라 음료 칸에서 한두 병 같이 담으면 됩니다. 고기·과메기·수정방 8호는 각자 챙겨 오고, 여기서는 일회용품과 기본 주류·음료만 사면 돼요.</p>
 
     <div class="places">
       <article class="card place">
@@ -1358,7 +1384,8 @@
     { src:"images/venue-inside-hall.jpg", t:"5층 실내 홀", d:"긴 원목 테이블 네 줄과 120인치 스크린. 과메기는 여기서 굽습니다." },
     { src:"images/venue-inside-tables.jpg", t:"실내 테이블·소파 존", d:"테이블마다 앉아서 먹고, 뒤편 소파베드에서 쉬어도 됩니다." },
     { src:"images/venue-inside-lounge.jpg", t:"소파 라운지", d:"사진 남기기 좋은 자리. 담요와 쿠션도 있습니다." },
-    { src:"images/venue-boardgames.jpg", t:"보드게임 30여 종", d:"스플렌더·루미큐브·셜록13·할리갈리 등. 노래방도 있습니다." }
+    { src:"images/venue-boardgames.jpg", t:"보드게임 30여 종", d:"스플렌더·루미큐브·셜록13·할리갈리 등. 노래방도 있습니다." },
+    { src:"images/suijingfang-8.jpg", t:"수정방 8호 (水井坊 臻酿八号)", d:"중국 쓰촨 수정방(水井坊)의 8호. 농향형 백주 52도 · 500mL 두 병입니다." }
   ];
   var lb = document.getElementById("lb");
   var lbImg = document.getElementById("lbImg");
